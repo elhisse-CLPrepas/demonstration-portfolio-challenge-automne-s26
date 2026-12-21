@@ -1,0 +1,1 @@
+﻿{"name":"demonstration-portfolio-challenge-automne-s26","version":"1.0.0","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"dev":"vite","build":"node scripts/generer-livrables.mjs && vite build","check":"npm run build && node scripts/verifier.mjs","preview":"vite preview","start":"node scripts/serve-local.mjs --open"},"devDependencies":{"vite":"8.4.5"}}

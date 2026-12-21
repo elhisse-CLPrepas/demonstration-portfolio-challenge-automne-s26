@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-21T14:59:58.000Z",
+  "workshop": "http://127.0.0.1:4260/",
+  "checks": [
+    {
+      "name": "Atelier S26 accessible",
+      "ok": true
+    },
+    {
+      "name": "Onze rubriques atelier préservées",
+      "ok": true
+    },
+    {
+      "name": "Nouvelle démonstration mise en avant",
+      "ok": true
+    },
+    {
+      "name": "Trois fichiers de pilotage",
+      "ok": true
+    },
+    {
+      "name": "Document intégral Instructions de production de la séance S26",
+      "ok": true
+    },
+    {
+      "name": "Texte identique au téléchargement",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement Markdown",
+      "ok": true
+    },
+    {
+      "name": "Copie traitée",
+      "ok": true
+    },
+    {
+      "name": "Document intégral Prompt maître — démonstration réelle S26",
+      "ok": true
+    },
+    {
+      "name": "Texte identique au téléchargement",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement Markdown",
+      "ok": true
+    },
+    {
+      "name": "Copie traitée",
+      "ok": true
+    },
+    {
+      "name": "Document intégral Agent de suivi, structure et contrôle qualité",
+      "ok": true
+    },
+    {
+      "name": "Texte identique au téléchargement",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement Markdown",
+      "ok": true
+    },
+    {
+      "name": "Copie traitée",
+      "ok": true
+    },
+    {
+      "name": "Cadre intégré avec onze rubriques",
+      "ok": true
+    },
+    {
+      "name": "Dix preuves intégrées",
+      "ok": true
+    },
+    {
+      "name": "Neuf parties intégrées",
+      "ok": true
+    },
+    {
+      "name": "Ouverture en grand locale",
+      "ok": true
+    },
+    {
+      "name": "Logo LN-IA",
+      "ok": true
+    },
+    {
+      "name": "Ordre normalisé des onze rubriques",
+      "ok": true
+    },
+    {
+      "name": "Onze contrats pédagogiques",
+      "ok": true
+    },
+    {
+      "name": "Onze navigations séquentielles",
+      "ok": true
+    },
+    {
+      "name": "Validation humaine en attente",
+      "ok": true
+    },
+    {
+      "name": "Dix identifiants uniques",
+      "ok": true
+    },
+    {
+      "name": "Source disponible documents/01-portfolio-professionnel-v1.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible documents/02-preuve-26.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible documents/04-matrice-competences-preuves.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/documents/02-selection-preuves-portfolio.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/documents/04-progression-avant-apres.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/correction-palette.diff",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/P07.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible documents/03-conducteur-seance.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible pilotage/INSTRUCTIONS-PRODUCTION-S26.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible pilotage/PROMPT-MAITRE-PRODUCTION-S26.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible pilotage/AGENTS.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible documents/06-rapport-qualite.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible documents/05-journal-suivi.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/P01.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/P03.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/P04.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/P06.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/P05.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/P10.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/P02.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/P08.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible sources-s25/preuves/P09.md",
+      "ok": true
+    },
+    {
+      "name": "Dialogue source ouvert",
+      "ok": true
+    },
+    {
+      "name": "P09 conserve sa provenance",
+      "ok": true
+    },
+    {
+      "name": "Fermeture clavier du dialogue",
+      "ok": true
+    },
+    {
+      "name": "Focus restitué à la preuve",
+      "ok": true
+    },
+    {
+      "name": "Paragraphe actualisé sans serveur",
+      "ok": true
+    },
+    {
+      "name": "Export du paragraphe",
+      "ok": true
+    },
+    {
+      "name": "Export conforme au texte saisi",
+      "ok": true
+    },
+    {
+      "name": "Portfolio téléchargeable",
+      "ok": true
+    },
+    {
+      "name": "Projection active",
+      "ok": true
+    },
+    {
+      "name": "Sommaire masqué en projection",
+      "ok": true
+    },
+    {
+      "name": "Mobile sans débordement",
+      "ok": true
+    },
+    {
+      "name": "Retour effectif vers S26",
+      "ok": true
+    },
+    {
+      "name": "Présentation S26 retrouvée",
+      "ok": true
+    },
+    {
+      "name": "Aucune exception JavaScript",
+      "ok": true
+    },
+    {
+      "name": "Aucune ressource locale en erreur",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "validation": "EN ATTENTE",
+  "publication": "NON EXECUTEE"
+}

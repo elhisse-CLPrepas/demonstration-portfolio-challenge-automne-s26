@@ -1,0 +1,43 @@
+﻿# Démonstration réelle S26 — Portfolio professionnel
+
+Version locale à valider · 21 décembre 2026 · LN-IA.
+
+La démonstration reprend le corpus réel S25 pour construire un portfolio en neuf parties, une Preuve 26, un index unique P01–P10 et une matrice consolidée. L’interface suit les onze rubriques normalisées LN-IA et utilise Vite 8.4.5, des ressources locales et un lecteur de documents chargé à la demande.
+
+## Consulter
+
+Node.js 24 requis. Double-cliquer sur `Lancer-Demonstration-S26.cmd`, ou exécuter :
+
+```powershell
+npm ci
+npm run check
+npm start
+```
+
+Présentation locale : http://127.0.0.1:4262. Le retour vers l’atelier local utilise http://127.0.0.1:4260/#demonstration. Garder la console du serveur ouverte ; Ctrl+C pour l’arrêter.
+
+Les trois fichiers de pilotage sont dans `public/pilotage/`. Le portfolio et les autres livrables sont dans `public/documents/`. Les copies sources S25 sont dans `public/sources-s25/`, avec leur manifeste et leurs dates.
+
+## Intégration dans S26
+
+Depuis la racine de l’atelier parent :
+
+```powershell
+npm --prefix demonstration-portfolio-s26 run check
+node scripts/synchroniser-portfolio-s26.mjs
+npm run check
+```
+
+La copie générée dans `public/portfolio-s26/` utilise une base relative. Le paramètre fixe `?integre=1` active le lien de retour vers `../#demonstration`. Il ne permet pas de choisir une destination arbitraire. La présentation fonctionne dans le cadre S26 ou en grand.
+
+## Dépôt local et publication préparée
+
+Dépôt proposé : `elhisse-CLPrepas/demonstration-portfolio-challenge-automne-s26`. Aucun dépôt distant, push ou publication n’est exécuté avant l’accord explicite du pilote. Le dépôt Git local est autonome ; node_modules, dist, caches et captures en sont exclus.
+
+Le workflow Pages est préparé à déclenchement manuel uniquement. Après validation : confirmer le nom du dépôt et le format Git demandé par le serveur, configurer le remote, pousser sans force, activer Pages, adapter les métadonnées publiques et retirer noindex/Disallow si l’indexation est autorisée, puis lancer le workflow. La base prévue est `/demonstration-portfolio-challenge-automne-s26/`. Tester l’URL publique et le retour vers le site S26 avant de déclarer la publication terminée.
+
+Le code source est local ; la publication ne constitue pas une validation pédagogique ni une certification individuelle. Les recettes historiques P08/P09 restent distinctes des contrôles actuels.
+
+## Ressources et droits
+
+Logo et affiche LN-IA fournis par le pilote. Polices Inter et Barlow Condensed avec licences OFL conservées dans `src/fonts/`. Les extraits S25 gardent leurs références et limites. Aucun accès aux fichiers privés du Challenge n’est nécessaire pour consulter cette présentation.

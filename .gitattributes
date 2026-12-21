@@ -1,0 +1,12 @@
+*.md text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.cmd text eol=crlf
+public/sources-s25/** -text
+*.md whitespace=-blank-at-eol,-blank-at-eof
+*.txt whitespace=-blank-at-eol,-blank-at-eof
+public/sources-s25/** whitespace=-blank-at-eol,-blank-at-eof
