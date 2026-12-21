@@ -143,3 +143,17 @@ Prochaine décision : le pilote relit le portfolio et les limites puis confirme 
 - L’historique source reste en SHA-256 ; les identifiants des commits distants seront différents.
 - Prochaine action : vérifier les fichiers et les parents des commits des deux historiques après le push.
 - Pages : NON DÉPLOYÉ. Validation pédagogique : EN ATTENTE.
+
+## 21 décembre 2026 — synchronisation distante réalisée
+
+- Fuseau : Africa/Casablanca. Phase : versionnement. État : TERMINÉ.
+- Dépôt public : https://github.com/elhisse-CLPrepas/demonstration-portfolio-challenge-automne-s26
+- Premier push normal réussi sur main ; référence distante vérifiée.
+- Contrôle exécuté : cinq commits, 387 versions de fichiers identiques entre les formats SHA-256 source et SHA-1 de publication ; métadonnées et filiation conservées.
+- État source vérifié : ac0292952758863f94f0ad48b6d126d653cd5d6f68ba0c489c1ce8fb697856a9.
+- État GitHub correspondant : 72b6490a148dff2717ad06febb461fadf8338c91.
+- Build et contrôle documentaire conformes ; 35 sources S25 intactes, 78 liens locaux vérifiés.
+- Écart de format Git résolu par le script de publication contrôlé. Aucun push forcé.
+- Cette entrée constitue une clôture documentaire supplémentaire à versionner et synchroniser.
+- Validation pédagogique : EN ATTENTE. GitHub Pages : NON DÉPLOYÉ.
+- Prochaine action du pilote : relire le portfolio et décider de la publication du site.
