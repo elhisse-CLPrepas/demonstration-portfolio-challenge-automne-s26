@@ -2,7 +2,7 @@
 
 ## État
 
-README autonome validé par le pilote le 21 décembre 2026 ; production locale autorisée. La version complète du portfolio reste à relire. Validation pédagogique globale et accord de publication : EN ATTENTE.
+README autonome validé par le pilote le 21 décembre 2026 ; production locale autorisée. La version complète du portfolio reste à relire. Validation pédagogique globale : EN ATTENTE. Publication GitHub Pages : AUTORISÉE par le pilote le 21 décembre 2026.
 
 ## Contrôles documentaires et de build
 
@@ -86,10 +86,14 @@ Date : 2026-12-21T16:33:55.927Z.
 
 [Mesures structurées](recette-technique.json).
 
+## Recette préalable à GitHub Pages
+
+80 contrôles conformes sur 80, exécutés le 2026-12-21T17:07:38.326Z. [Mesures de la recette Pages locale](recette-pages-locale.json). Bureau, mobile, rubriques actives, contrats, paginations, Projection, documents et contrastes des zones sombres ont été contrôlés.
+
 ## Limites
 
-Le corpus complet du Challenge n’est pas réaudité. Les recettes historiques P08 et P09 ne sont pas rejouées. Aucun lecteur d’écran ni appareil physique testé. Aucun acquis individuel ni résultat d’animation présumé. La publication autonome n’est pas exécutée.
+Le corpus complet du Challenge n’est pas réaudité. Les recettes historiques P08 et P09 ne sont pas rejouées. Aucun lecteur d’écran ni appareil physique testé. Aucun acquis individuel ni résultat d’animation présumé. L’état du déploiement public est consigné séparément dans le rapport de publication.
 
 ## Décision humaine
 
-EN ATTENTE : le pilote doit relire le récit, la justesse des contributions et les limites, puis confirmer ou refuser la validation et la publication.
+EN ATTENTE : le pilote doit relire le récit, la justesse des contributions et les limites, puis confirmer ou refuser la validation pédagogique. La publication GitHub Pages a été autorisée séparément.

@@ -62,3 +62,9 @@ Validation pédagogique globale du portfolio et accord de publication : EN ATTEN
 Le pilote autorise explicitement le commit local propre puis le versionnement distant de la démonstration sur GitHub. Cette décision autorise la création du dépôt autonome, la configuration de `origin` et le push normal de `main`.
 
 La validation pédagogique du portfolio reste en attente. Le workflow Pages reste manuel ; aucune mise en ligne du site ni indexation publique n’est déclenchée par ce versionnement.
+
+## Publication GitHub Pages autorisée — 21 décembre 2026
+
+Le pilote demande explicitement la configuration et la publication GitHub Pages de la démonstration. Cette instruction autorise les métadonnées publiques, l’indexation, l’activation de Pages, le push de la configuration et le déclenchement manuel du workflow, puis la recette publique. La validation pédagogique globale reste EN ATTENTE.
+
+Pour ce dépôt autonome : source SHA-256, copie de publication SHA-1. Utiliser scripts/publier-github.ps1, qui vérifie les fichiers et la filiation avant le push. La règle de conversion inverse du dépôt parent concerne uniquement l’atelier.

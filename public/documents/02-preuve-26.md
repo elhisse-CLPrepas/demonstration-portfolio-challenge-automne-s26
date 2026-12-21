@@ -27,5 +27,5 @@ Le pilote définit le mandat et décide de la validation. L’assistant prépare
 Les anciens sites, les acquisitions individuelles, les appareils physiques et le lecteur d’écran ne sont pas validés par ce travail. Aucune animation de séance n’est présumée réalisée.
 
 Validation pédagogique : EN ATTENTE.
-Accord de publication : NON REÇU — version locale demandée par le pilote.
+Accord de publication GitHub Pages : REÇU le 21 décembre 2026. Validation pédagogique distincte : EN ATTENTE.
 Prochaine action : relire le portfolio et sa cohérence avec les preuves, puis recevoir la décision du pilote.

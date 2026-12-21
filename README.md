@@ -59,3 +59,9 @@ powershell -ExecutionPolicy Bypass -File scripts/publier-github.ps1
 ```
 
 Ce script exige un dépôt propre, convertit l’historique de `main` dans un dépôt nu SHA-1 exclu de Git, puis pousse sans force et vérifie la référence distante. Les identifiants de commits diffèrent entre les deux formats ; le contenu des fichiers et la succession des commits sont conservés. Le script ne déclenche pas le workflow Pages manuel.
+
+## Publication GitHub Pages
+
+Publication autorisée par le pilote le 21 décembre 2026. Adresse prévue : https://elhisse-clprepas.github.io/demonstration-portfolio-challenge-automne-s26/
+
+Pages utilise GitHub Actions ; lancer manuellement le workflow pages.yml depuis main après les contrôles et le push via scripts/publier-github.ps1. La base Vite est /demonstration-portfolio-challenge-automne-s26/. Les métadonnées publiques, le sitemap et robots.txt sont inclus. La validation pédagogique du portfolio V1 reste distincte de la mise en ligne.

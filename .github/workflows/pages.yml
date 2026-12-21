@@ -1,4 +1,4 @@
-name: Publier la demonstration portfolio S26 apres validation
+name: Publier la demonstration portfolio S26
 on:
   workflow_dispatch:
 permissions:

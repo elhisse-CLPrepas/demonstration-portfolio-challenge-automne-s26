@@ -1,0 +1,329 @@
+{
+  "url": "http://127.0.0.1:4260/portfolio-s26/?integre=1",
+  "date": "2026-12-21T17:07:38.326Z",
+  "checks": [
+    {
+      "name": "Accueil HTTP 200",
+      "ok": true
+    },
+    {
+      "name": "Onze noms et ordre normalisés",
+      "ok": true
+    },
+    {
+      "name": "Sommaire complet 01 à 11",
+      "ok": true
+    },
+    {
+      "name": "Onze sections",
+      "ok": true
+    },
+    {
+      "name": "Onze contrats complets",
+      "ok": true
+    },
+    {
+      "name": "Repère Accueil",
+      "ok": true
+    },
+    {
+      "name": "Pagination Accueil",
+      "ok": true
+    },
+    {
+      "name": "Repère Livrables",
+      "ok": true
+    },
+    {
+      "name": "Pagination Livrables",
+      "ok": true
+    },
+    {
+      "name": "Repère Prérequis",
+      "ok": true
+    },
+    {
+      "name": "Pagination Prérequis",
+      "ok": true
+    },
+    {
+      "name": "Repère Méthode",
+      "ok": true
+    },
+    {
+      "name": "Pagination Méthode",
+      "ok": true
+    },
+    {
+      "name": "Repère Démonstration",
+      "ok": true
+    },
+    {
+      "name": "Pagination Démonstration",
+      "ok": true
+    },
+    {
+      "name": "Repère Atelier pratique",
+      "ok": true
+    },
+    {
+      "name": "Pagination Atelier pratique",
+      "ok": true
+    },
+    {
+      "name": "Repère Prompt maître",
+      "ok": true
+    },
+    {
+      "name": "Pagination Prompt maître",
+      "ok": true
+    },
+    {
+      "name": "Repère Contrôle qualité",
+      "ok": true
+    },
+    {
+      "name": "Pagination Contrôle qualité",
+      "ok": true
+    },
+    {
+      "name": "Repère Exemple",
+      "ok": true
+    },
+    {
+      "name": "Pagination Exemple",
+      "ok": true
+    },
+    {
+      "name": "Repère Préparation de S27",
+      "ok": true
+    },
+    {
+      "name": "Pagination Préparation de S27",
+      "ok": true
+    },
+    {
+      "name": "Repère Ressources",
+      "ok": true
+    },
+    {
+      "name": "Pagination Ressources",
+      "ok": true
+    },
+    {
+      "name": "Neuf parties du portfolio",
+      "ok": true
+    },
+    {
+      "name": "Dix preuves uniques",
+      "ok": true
+    },
+    {
+      "name": "Trois réalisations détaillées",
+      "ok": true
+    },
+    {
+      "name": "Logo chargé",
+      "ok": true
+    },
+    {
+      "name": "Affiche chargée",
+      "ok": true
+    },
+    {
+      "name": "URL canonique",
+      "ok": true
+    },
+    {
+      "name": "Indexation publique",
+      "ok": true
+    },
+    {
+      "name": "Image de partage",
+      "ok": true
+    },
+    {
+      "name": "Twitter card",
+      "ok": true
+    },
+    {
+      "name": "Données structurées",
+      "ok": true
+    },
+    {
+      "name": "Ressource publique robots.txt",
+      "ok": true
+    },
+    {
+      "name": "Ressource publique sitemap.xml",
+      "ok": true
+    },
+    {
+      "name": "Ressource publique .nojekyll",
+      "ok": true
+    },
+    {
+      "name": "Ressource publique 404.html",
+      "ok": true
+    },
+    {
+      "name": "Sitemap déclaré dans robots",
+      "ok": true
+    },
+    {
+      "name": "Document accessible documents/01-portfolio-professionnel-v1.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible documents/02-preuve-26.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible documents/04-matrice-competences-preuves.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/documents/02-selection-preuves-portfolio.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/documents/04-progression-avant-apres.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/correction-palette.diff",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/P07.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible documents/03-conducteur-seance.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible pilotage/INSTRUCTIONS-PRODUCTION-S26.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible pilotage/PROMPT-MAITRE-PRODUCTION-S26.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible pilotage/AGENTS.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible documents/06-rapport-qualite.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible documents/05-journal-suivi.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible documents/07-fiche-relecture-pilote.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/P01.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/P03.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/P04.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/P06.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/P05.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/P10.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/P02.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/P08.md",
+      "ok": true
+    },
+    {
+      "name": "Document accessible sources-s25/preuves/P09.md",
+      "ok": true
+    },
+    {
+      "name": "Rubrique active unique",
+      "ok": true
+    },
+    {
+      "name": "Source et provenance P09 lisibles",
+      "ok": true
+    },
+    {
+      "name": "Focus restitué après lecture",
+      "ok": true
+    },
+    {
+      "name": "Téléchargement portfolio",
+      "ok": true
+    },
+    {
+      "name": "Constructeur de paragraphe",
+      "ok": true
+    },
+    {
+      "name": "Contraste des zones sombres",
+      "ok": true
+    },
+    {
+      "name": "Mode Projection actif",
+      "ok": true
+    },
+    {
+      "name": "Sommaire masqué en Projection",
+      "ok": true
+    },
+    {
+      "name": "Retour au mode normal",
+      "ok": true
+    },
+    {
+      "name": "Mobile sans débordement",
+      "ok": true
+    },
+    {
+      "name": "Sommaire mobile visible",
+      "ok": true
+    },
+    {
+      "name": "Retour effectif à l’atelier",
+      "ok": true
+    },
+    {
+      "name": "Rubrique Démonstration de S26 retrouvée",
+      "ok": true
+    },
+    {
+      "name": "Aucune erreur JavaScript",
+      "ok": true
+    },
+    {
+      "name": "Aucune ressource en erreur",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "validationPedagogique": "EN ATTENTE"
+}

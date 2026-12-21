@@ -49,6 +49,6 @@ Validation pédagogique globale : EN ATTENTE.
 
 Décision du pilote : à renseigner (valider / demander des corrections).
 
-Publication autonome : NON AUTORISÉE dans le mandat local actuel. Une autorisation explicite distincte est nécessaire avant création du remote, push ou déploiement.
+Publication autonome GitHub Pages : AUTORISÉE par le pilote le 21 décembre 2026. Cette autorisation ne vaut pas validation pédagogique du portfolio.
 
 Date et nom du validateur : à renseigner.

@@ -157,3 +157,23 @@ Prochaine décision : le pilote relit le portfolio et les limites puis confirme 
 - Cette entrée constitue une clôture documentaire supplémentaire à versionner et synchroniser.
 - Validation pédagogique : EN ATTENTE. GitHub Pages : NON DÉPLOYÉ.
 - Prochaine action du pilote : relire le portfolio et décider de la publication du site.
+
+## 21 décembre 2026 — préparation de GitHub Pages
+
+- Fuseau : Africa/Casablanca. Phase : publication. État : EN COURS.
+- Décision reçue : le pilote autorise la configuration et la publication GitHub Pages de la démonstration.
+- Actions : métadonnées publiques, URL canonique, partage social, sitemap, robots.txt, page 404 et statut cohérent avec l’autorisation.
+- Contrôles à exécuter : build Vite, recette navigateur bureau/mobile, onze rubriques, contrats, paginations, rubrique active, contraste et Projection, puis déploiement et recette publique.
+- Sources S25 et dates historiques préservées. Validation pédagogique : EN ATTENTE.
+- Prochaine action : contrôler la version candidate avant activation du site.
+
+## 21 décembre 2026 — recette préalable à la publication
+
+- Fuseau : Africa/Casablanca. Phase : contrôle avant publication. État : TERMINÉ.
+- npm run check autonome et atelier : conformes ; 35 sources historiques intactes et copie intégrée vérifiée.
+- Recette Pages locale : 80 contrôles conformes, dont onze noms dans l’ordre, onze contrats complets, onze paginations exactes, repères 01–11 et rubrique active.
+- Bureau et mobile 390 px inspectés ; Projection contrôlée ; contrastes des zones sombres conformes aux seuils appliqués par la recette.
+- Contrôles de documents, téléchargement, source P09, clavier, métadonnées et retour effectif vers l’atelier : conformes.
+- Mesures : recette-pages-locale.json et docs/contrastes-pages-locale.json. Appareils physiques et lecteur d’écran non testés.
+- Prochaine action : activer GitHub Pages, déployer puis contrôler l’URL publique.
+- Validation pédagogique globale : EN ATTENTE. Autorisation de publication : REÇUE.

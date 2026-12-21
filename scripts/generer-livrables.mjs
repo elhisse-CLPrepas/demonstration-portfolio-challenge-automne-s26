@@ -36,7 +36,7 @@ Le pilote définit le mandat et décide de la validation. L’assistant prépare
 Les anciens sites, les acquisitions individuelles, les appareils physiques et le lecteur d’écran ne sont pas validés par ce travail. Aucune animation de séance n’est présumée réalisée.
 
 Validation pédagogique : EN ATTENTE.
-Accord de publication : NON REÇU — version locale demandée par le pilote.
+Accord de publication GitHub Pages : REÇU le 21 décembre 2026. Validation pédagogique distincte : EN ATTENTE.
 Prochaine action : relire le portfolio et sa cohérence avec les preuves, puis recevoir la décision du pilote.
 `)
 await write('04-matrice-competences-preuves.md',`# Matrice consolidée P01–P10 — S26\n\nDix preuves héritées de S25, Modules 01 à 07. Les résultats ci-dessous portent sur le dispositif.\n\n| Preuve | Module | Compétence documentée | Limite |\n|---|---|---|---|\n${index}\n\nL’appartenance au module est donnée par la provenance, pas par le numéro Pxx. Aucune autonomie individuelle ne se déduit de cette matrice.`)
@@ -72,11 +72,13 @@ try {await access(out+'05-journal-suivi.md')} catch {
 let report
 try {report=JSON.parse(await readFile(out+'recette-technique.json','utf8'))} catch {}
 const checks=report?.checks||[]
+let pagesReport
+try {pagesReport=JSON.parse(await readFile(out+'recette-pages-locale.json','utf8'))} catch {}
 await write('06-rapport-qualite.md',`# Rapport qualité — Démonstration S26
 
 ## État
 
-README autonome validé par le pilote le 21 décembre 2026 ; production locale autorisée. La version complète du portfolio reste à relire. Validation pédagogique globale et accord de publication : EN ATTENTE.
+README autonome validé par le pilote le 21 décembre 2026 ; production locale autorisée. La version complète du portfolio reste à relire. Validation pédagogique globale : EN ATTENTE. Publication GitHub Pages : AUTORISÉE par le pilote le 21 décembre 2026.
 
 ## Contrôles documentaires et de build
 
@@ -86,13 +88,17 @@ Le script npm run check vérifie la compilation, les dix preuves, les neuf parti
 
 ${report?`Date : ${report.date}.\n\n${checks.filter(c=>c.ok).length} contrôles conformes sur ${checks.length}.\n\n| Contrôle | Résultat |\n|---|---|\n${checks.map(c=>`| ${c.name} | ${c.ok?'CONFORME':'NON CONFORME'} |`).join('\n')}\n\n[Mesures structurées](recette-technique.json).`:'NON VÉRIFIÉ tant que la recette technique n’a pas été exécutée et consignée.'}
 
+## Recette préalable à GitHub Pages
+
+${pagesReport?`${pagesReport.checks.filter(c=>c.ok).length} contrôles conformes sur ${pagesReport.checks.length}, exécutés le ${pagesReport.date}. [Mesures de la recette Pages locale](recette-pages-locale.json). Bureau, mobile, rubriques actives, contrats, paginations, Projection, documents et contrastes des zones sombres ont été contrôlés.`:'Recette Pages locale non consignée.'}
+
 ## Limites
 
-Le corpus complet du Challenge n’est pas réaudité. Les recettes historiques P08 et P09 ne sont pas rejouées. Aucun lecteur d’écran ni appareil physique testé. Aucun acquis individuel ni résultat d’animation présumé. La publication autonome n’est pas exécutée.
+Le corpus complet du Challenge n’est pas réaudité. Les recettes historiques P08 et P09 ne sont pas rejouées. Aucun lecteur d’écran ni appareil physique testé. Aucun acquis individuel ni résultat d’animation présumé. L’état du déploiement public est consigné séparément dans le rapport de publication.
 
 ## Décision humaine
 
-EN ATTENTE : le pilote doit relire le récit, la justesse des contributions et les limites, puis confirmer ou refuser la validation et la publication.
+EN ATTENTE : le pilote doit relire le récit, la justesse des contributions et les limites, puis confirmer ou refuser la validation pédagogique. La publication GitHub Pages a été autorisée séparément.
 `)
 console.log('Sept livrables S26 générés ; validation humaine conservée en attente.')
 
@@ -137,7 +143,7 @@ Validation pédagogique globale : EN ATTENTE.
 
 Décision du pilote : à renseigner (valider / demander des corrections).
 
-Publication autonome : NON AUTORISÉE dans le mandat local actuel. Une autorisation explicite distincte est nécessaire avant création du remote, push ou déploiement.
+Publication autonome GitHub Pages : AUTORISÉE par le pilote le 21 décembre 2026. Cette autorisation ne vaut pas validation pédagogique du portfolio.
 
 Date et nom du validateur : à renseigner.
 `)

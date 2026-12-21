@@ -97,7 +97,7 @@ Sources : [P01](../sources-s25/preuves/P01.md) · [P02](../sources-s25/preuves/P
 
 ## 8. Ma prochaine étape professionnelle
 
-Soumettre ce portfolio au pilote, intégrer ses corrections, puis préparer pour S27 du 25 décembre une production à démontrer, un avant/après et trois messages essentiels. La publication autonome reste en attente de son accord ; aucune observation d’animation ou de participant n’est inventée.
+Soumettre ce portfolio au pilote, intégrer ses corrections, puis préparer pour S27 du 25 décembre une production à démontrer, un avant/après et trois messages essentiels. La publication autonome est autorisée par le pilote ; la validation pédagogique reste en attente et aucune observation d’animation ou de participant n’est inventée.
 
 Sources : [P07](../sources-s25/preuves/P07.md) · [P09](../sources-s25/preuves/P09.md)
 
