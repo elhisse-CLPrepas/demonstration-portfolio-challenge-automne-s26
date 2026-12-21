@@ -10,7 +10,7 @@ for(const file of manifest.files) {
  if(createHash('sha256').update(bytes).digest('hex')!==file.sha256) throw Error(`Source modifiée : ${file.path}`)
 }
 let count=0
-for(const name of ['01-portfolio-professionnel-v1.md','02-preuve-26.md','03-conducteur-seance.md','04-matrice-competences-preuves.md','05-journal-suivi.md','06-rapport-qualite.md','07-fiche-relecture-pilote.md']) {
+for(const name of ['01-portfolio-professionnel-v1.md','02-preuve-26.md','03-conducteur-seance.md','04-matrice-competences-preuves.md','05-journal-suivi.md','06-rapport-qualite.md','07-fiche-relecture-pilote.md','08-publication-github-pages.md']) {
  const target=path.resolve('dist/documents',name)
  const text=await readFile(target,'utf8')
  for(const [,href] of text.replace(/```[\s\S]*?```/g,'').matchAll(/\]\(([^)]+)\)/g)) {

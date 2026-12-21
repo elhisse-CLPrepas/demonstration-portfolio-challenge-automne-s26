@@ -4,3 +4,5 @@ dist/
 .env*
 captures/
 /.git-publication-sha1/
+
+/rapports/

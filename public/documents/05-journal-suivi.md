@@ -177,3 +177,14 @@ Prochaine décision : le pilote relit le portfolio et les limites puis confirme 
 - Mesures : recette-pages-locale.json et docs/contrastes-pages-locale.json. Appareils physiques et lecteur d’écran non testés.
 - Prochaine action : activer GitHub Pages, déployer puis contrôler l’URL publique.
 - Validation pédagogique globale : EN ATTENTE. Autorisation de publication : REÇUE.
+
+## 21 décembre 2026 — première publication contrôlée
+
+- Fuseau : Africa/Casablanca. Phase : publication. État : TERMINÉ.
+- Workflow 50866097017 : build et déploiement réussis. Commit GitHub publié : e9e145aae3b6fecf8ab16d775cfe02593a78f4de.
+- URL publique HTTPS : https://elhisse-clprepas.github.io/demonstration-portfolio-challenge-automne-s26/
+- Recette publique : 79 contrôles conformes, dont navigation, sources, téléchargement, contrastes, mobile, Projection et retour S26.
+- Écarts corrigés dans la recette : contrôle de .nojekyll déplacé au build ; attente du chargement de la rubrique au retour vers l’atelier.
+- Fichiers : rapport 08 de publication, mesures publiques datées, script autonome de recette et dépendance Playwright fixée.
+- Validation pédagogique globale : EN ATTENTE. Publication du site : RÉALISÉE.
+- Prochaine action : synchroniser la clôture documentaire et son lien de présentation, puis vérifier le dernier déploiement.

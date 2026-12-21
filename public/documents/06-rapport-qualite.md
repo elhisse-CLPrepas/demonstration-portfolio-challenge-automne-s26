@@ -92,7 +92,7 @@ Date : 2026-12-21T16:33:55.927Z.
 
 ## Limites
 
-Le corpus complet du Challenge n’est pas réaudité. Les recettes historiques P08 et P09 ne sont pas rejouées. Aucun lecteur d’écran ni appareil physique testé. Aucun acquis individuel ni résultat d’animation présumé. L’état du déploiement public est consigné séparément dans le rapport de publication.
+Le corpus complet du Challenge n’est pas réaudité. Les recettes historiques P08 et P09 ne sont pas rejouées. Aucun lecteur d’écran ni appareil physique testé. Aucun acquis individuel ni résultat d’animation présumé. La première publication publique a été vérifiée. Le [rapport de publication](08-publication-github-pages.md) conserve le workflow et la recette datée ; les nouvelles révisions demandent une nouvelle recette.
 
 ## Décision humaine
 

@@ -65,3 +65,21 @@ Ce script exige un dépôt propre, convertit l’historique de `main` dans un d�
 Publication autorisée par le pilote le 21 décembre 2026. Adresse prévue : https://elhisse-clprepas.github.io/demonstration-portfolio-challenge-automne-s26/
 
 Pages utilise GitHub Actions ; lancer manuellement le workflow pages.yml depuis main après les contrôles et le push via scripts/publier-github.ps1. La base Vite est /demonstration-portfolio-challenge-automne-s26/. Les métadonnées publiques, le sitemap et robots.txt sont inclus. La validation pédagogique du portfolio V1 reste distincte de la mise en ligne.
+
+## Site en ligne et recette reproductible
+
+La première publication du 21 décembre 2026 a réussi : [ouvrir la démonstration](https://elhisse-clprepas.github.io/demonstration-portfolio-challenge-automne-s26/).
+
+Lire le [rapport de publication et ses limites](public/documents/08-publication-github-pages.md). La première recette publique comprend 79 contrôles conformes ; ses mesures datées sont conservées. La validation pédagogique globale reste en attente.
+
+Pour refaire la recette navigateur depuis ce dépôt autonome :
+
+```powershell
+npm ci
+npx playwright install chromium
+npm run recette:pages
+```
+
+Playwright est fixé dans les dépendances de développement. Pour réutiliser un navigateur déjà installé, définir PLAYWRIGHT_CHROMIUM_EXECUTABLE avec son chemin. Les captures et rapports de nouvelle exécution sont écrits dans rapports/ et exclus de Git. Le script accepte une URL et un libellé de rapport en arguments.
+
+Pour publier une révision contrôlée : commit propre, scripts/publier-github.ps1, puis déclenchement manuel de pages.yml sur main. Rejouer ensuite la recette publique.
