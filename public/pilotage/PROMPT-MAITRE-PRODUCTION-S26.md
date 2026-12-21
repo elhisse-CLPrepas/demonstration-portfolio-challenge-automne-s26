@@ -47,3 +47,7 @@ Demande au pilote de valider la version concrète et de confirmer le dépôt pro
 À CHAQUE REPRISE
 Lis le dernier journal, vérifie les sorties et poursuis au premier point incomplet. Rapporte les fichiers, contrôles, écarts, limites et prochaine décision. Ne confonds pas compilation, publication et validation pédagogique.
 ```
+
+## Reprise autorisée — 21 décembre 2026
+
+Le README du projet autonome est validé par le pilote. Reprendre les phases locales 0 à 7 et actualiser le README de l’atelier, le journal et les contrôles ; ne pas demander à nouveau la validation de ce README. La commande `npm run production:s26` initialise les dépendances nécessaires et exécute la reconstruction, la synchronisation et les recettes locales. Elle ne remplace pas la relecture du récit par le pilote et ne déclenche pas la phase 8 de publication.

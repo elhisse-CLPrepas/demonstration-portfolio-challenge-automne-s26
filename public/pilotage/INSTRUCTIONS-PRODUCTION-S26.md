@@ -69,3 +69,9 @@ Distinguer le diff historique P07 et P09 des tests actuels de la nouvelle interf
 ## 8. Décision finale
 
 Proposer **VERSION LOCALE CONTRÔLÉE — À VALIDER** uniquement avec des résultats inspectables. Le pilote prononce la validation pédagogique. Après accord de publication seulement : vérifier le dépôt distant, créer ou configurer le remote sans écraser un existant, pousser sans force, activer Pages, suivre le workflow et tester l’URL réellement publiée.
+
+## Décision du pilote — 21 décembre 2026
+
+Le pilote a explicitement validé `demonstration-portfolio-s26/README.md` et demandé la mise à jour du README de l’atelier ainsi que l’initialisation et la reprise de la production locale à partir des présents fichiers.
+
+Cette validation du README est acquise et ne doit pas être redemandée. La production et l’intégration locales sont autorisées. La validation pédagogique globale du portfolio et l’accord de publication restent en attente ; aucun remote, push ou déploiement ne fait partie de cette reprise.

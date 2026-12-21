@@ -75,7 +75,7 @@ await write('06-rapport-qualite.md',`# Rapport qualité — Démonstration S26
 
 ## État
 
-Version locale à valider. Validation pédagogique et accord de publication : EN ATTENTE.
+README autonome validé par le pilote le 21 décembre 2026 ; production locale autorisée. La version complète du portfolio reste à relire. Validation pédagogique globale et accord de publication : EN ATTENTE.
 
 ## Contrôles documentaires et de build
 

@@ -50,3 +50,9 @@ Statuts de contrôle : CONFORME, NON CONFORME, NON VÉRIFIÉ, SANS OBJET. Un tes
 4. Laisser la validation pédagogique et la publication à EN ATTENTE.
 
 Ne jamais écrire « validé par le pilote », « publié » ou « prêt pour la finale » à partir de la seule réussite du build.
+
+## Validation partielle reçue — 21 décembre 2026
+
+Validation du README autonome : VALIDÉ, décision explicite du pilote reçue dans la conversation. Initialisation et reprise de la production locale : AUTORISÉES. Conserver cette décision dans le journal et le README de l’atelier sans la redemander.
+
+Validation pédagogique globale du portfolio et accord de publication : EN ATTENTE. La commande de production prépare les fichiers et enregistre ses contrôles ; elle ne réalise aucun commit automatique, remote, push ou déploiement.

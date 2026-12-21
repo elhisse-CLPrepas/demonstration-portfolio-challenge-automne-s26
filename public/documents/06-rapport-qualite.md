@@ -2,7 +2,7 @@
 
 ## État
 
-Version locale à valider. Validation pédagogique et accord de publication : EN ATTENTE.
+README autonome validé par le pilote le 21 décembre 2026 ; production locale autorisée. La version complète du portfolio reste à relire. Validation pédagogique globale et accord de publication : EN ATTENTE.
 
 ## Contrôles documentaires et de build
 
@@ -10,7 +10,7 @@ Le script npm run check vérifie la compilation, les dix preuves, les neuf parti
 
 ## Recette navigateur actuelle
 
-Date : 2026-12-21T14:59:58.000Z.
+Date : 2026-12-21T16:01:48.267Z.
 
 63 contrôles conformes sur 63.
 

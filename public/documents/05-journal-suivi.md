@@ -39,3 +39,22 @@ Prochaine décision : le pilote relit le portfolio et les limites puis confirme 
 - Le dépôt de l’atelier conserve ses modifications locales à relire ; aucune mise en ligne n’est exécutée.
 - État de la production : VERSION LOCALE CONTRÔLÉE — À VALIDER.
 - Validation du pilote : EN ATTENTE. Prochaine action : recevoir la revue du pilote.
+
+
+## 21 décembre 2026 à 17:01:17 — reprise autorisée
+
+- Phase 0 : reprise EN COURS depuis les trois fichiers de pilotage.
+- README autonome : VALIDÉ par le pilote le 21 décembre 2026 ; validation acquise.
+- Initialisation et production locales : AUTORISÉES.
+- Validation pédagogique globale : EN ATTENTE. Publication : NON AUTORISÉE.
+- Les modifications présentes et les fichiers du pilote sont conservés.
+
+
+## 21 décembre 2026 à 17:02:02 — contrôles de reprise terminés
+
+- Phases locales de production et d’intégration : TERMINÉES.
+- Recette démonstration : 63 contrôles conformes.
+- Recette atelier : 62 contrôles conformes.
+- Rapport qualité et mesures techniques actualisés ; les recettes historiques restent datées.
+- README autonome : VALIDÉ. Validation pédagogique globale : EN ATTENTE.
+- Aucun remote, commit automatique, push ou déploiement exécuté.
