@@ -1,4 +1,4 @@
-﻿export const project = {
+export const project = {
   title:'Synthétiser et construire le portfolio professionnel',
   subtitle:'Le cas réel du Challenge 100 Jours LN-IA — Automne 2026',
   date:'21 décembre 2026', status:'Version locale — à valider',
@@ -42,3 +42,27 @@ export const rubrics = [
  ['ressources','Ressources','Retrouver les documents et revenir à S26.','Des accès locaux cohérents et une publication préparée.'],
 ].map(([id,label,action,outcome])=>({id,label,action,outcome}))
 export const pilotFiles=[['INSTRUCTIONS-PRODUCTION-S26.md','Instructions de séance et de production'],['PROMPT-MAITRE-PRODUCTION-S26.md','Prompt maître de production'],['AGENTS.md','Agent de suivi et de contrôle qualité']]
+
+export const productionCases = [
+ {id:'supports',title:'Concevoir un parcours et harmoniser ses supports',refs:['P01','P03'],facts:[
+ ['Besoin','Disposer de supports cohérents pour animer le cycle Automne.'],
+ ['Action documentée','Structurer le premier atelier autour de la leçon, des prompts et des modèles ; documenter ensuite les adaptations des affiches et des versions.'],
+ ['Contrôle','Relier chaque affirmation aux pièces P01 et P03, en conservant les dates des rapports.'],
+ ['Résultat observable','Un parcours organisé et une harmonisation des supports sont documentés dans le corpus.'],
+ ['Limite','Ces pièces ne mesurent ni les acquis des participants ni leur autonomie.']
+ ]},
+ {id:'livraisons',title:'Qualifier une livraison avant son utilisation',refs:['P02','P04','P06','P08'],facts:[
+ ['Besoin','Savoir précisément ce qui fonctionne et ce qui reste à vérifier avant une animation.'],
+ ['Action documentée','Conserver les audits, le manifeste et les recettes ; distinguer compilation, publication, affichage et fonctionnement hors connexion.'],
+ ['Contrôle','P02 constate un build réussi et un échec Pages le 10 octobre. P06 conserve la vérification visuelle restante. P08 sépare la recette du 30 novembre du contrôle hors connexion du 18 décembre.'],
+ ['Résultat observable','Les livraisons disposent de constats consultables et de périmètres de contrôle explicites.'],
+ ['Limite','Les anciens sites ne sont pas retestés ici. Installation système et mise à jour d’une installation existante ne sont pas établies par P08.']
+ ]},
+ {id:'versions',title:'Rendre les versions et les corrections traçables',refs:['P05','P07','P09','P10'],facts:[
+ ['Besoin','Retrouver les états du travail et expliquer une correction sans perdre la provenance.'],
+ ['Action documentée','Séparer les dépôts et conserver les sauvegardes ; comparer la palette S25 et les conditions du bouton de mise à jour ; documenter la synchronisation S23.'],
+ ['Contrôle','P07 relie deux états Git au diff de palette. P09 montre la condition worker en attente et contrôleur actif. P10 conserve la relecture de l’index et le push normal.'],
+ ['Résultat observable','Les changements de code et les opérations de versionnement sont rattachés à des pièces identifiées.'],
+ ['Limite','Le test Edge du 2 décembre reste historique. P10 ne prouve pas une publication Pages ; aucun gain d’apprentissage ne se déduit des commits.']
+ ]},
+]

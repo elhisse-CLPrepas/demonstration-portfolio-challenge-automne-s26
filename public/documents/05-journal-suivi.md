@@ -58,3 +58,49 @@ Prochaine décision : le pilote relit le portfolio et les limites puis confirme 
 - Rapport qualité et mesures techniques actualisés ; les recettes historiques restent datées.
 - README autonome : VALIDÉ. Validation pédagogique globale : EN ATTENTE.
 - Aucun remote, commit automatique, push ou déploiement exécuté.
+
+
+## 21 décembre 2026 — poursuite éditoriale du prompt maître
+
+- Partie 4 développée en trois réalisations professionnelles, chacune avec besoin, action documentée, contrôle, résultat, limite et références.
+- Fiche 07 de relecture préparée pour le pilote ; aucune décision humaine présumée.
+- Les dix preuves et leurs dates restent inchangées. Le README validé est préservé.
+- Nouvelle recette technique à exécuter après cette modification.
+
+
+## 21 décembre 2026 à 17:22:40 — reprise autorisée
+
+- Phase 0 : reprise EN COURS depuis les trois fichiers de pilotage.
+- README autonome : VALIDÉ par le pilote le 21 décembre 2026 ; validation acquise.
+- Initialisation et production locales : AUTORISÉES.
+- Validation pédagogique globale : EN ATTENTE. Publication : NON AUTORISÉE.
+- Les modifications présentes et les fichiers du pilote sont conservés.
+
+
+## 21 décembre 2026 à 17:23:23 — contrôles de reprise terminés
+
+- Phases locales de production et d’intégration : TERMINÉES.
+- Recette démonstration : 67 contrôles conformes.
+- Recette atelier : 62 contrôles conformes.
+- Rapport qualité et mesures techniques actualisés ; les recettes historiques restent datées.
+- README autonome : VALIDÉ. Validation pédagogique globale : EN ATTENTE.
+- Aucun remote, commit automatique, push ou déploiement exécuté.
+
+
+## 21 décembre 2026 à 17:24:23 — reprise autorisée
+
+- Phase 0 : reprise EN COURS depuis les trois fichiers de pilotage.
+- README autonome : VALIDÉ par le pilote le 21 décembre 2026 ; validation acquise.
+- Initialisation et production locales : AUTORISÉES.
+- Validation pédagogique globale : EN ATTENTE. Publication : NON AUTORISÉE.
+- Les modifications présentes et les fichiers du pilote sont conservés.
+
+
+## 21 décembre 2026 à 17:24:55 — contrôles de reprise terminés
+
+- Phases locales de production et d’intégration : TERMINÉES.
+- Recette démonstration : 67 contrôles conformes.
+- Recette atelier : 62 contrôles conformes.
+- Rapport qualité et mesures techniques actualisés ; les recettes historiques restent datées.
+- README autonome : VALIDÉ. Validation pédagogique globale : EN ATTENTE.
+- Aucun remote, commit automatique, push ou déploiement exécuté.

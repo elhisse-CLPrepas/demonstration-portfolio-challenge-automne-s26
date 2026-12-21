@@ -1,10 +1,11 @@
-﻿import {readFile,writeFile,access} from 'node:fs/promises'
-import {proofs,parts} from '../src/data.js'
+import {readFile,writeFile,access} from 'node:fs/promises'
+import {proofs,parts,productionCases} from '../src/data.js'
 const out='public/documents/'
 const write=(name,text)=>writeFile(out+name,text.trim()+'\n')
 const link=id=>`[${id}](../sources-s25/preuves/${id}.md)`
 const index=proofs.map(p=>`| ${link(p.id)} | ${p.module} | ${p.skill} | ${p.limit} |`).join('\n')
-const portfolio='# Portfolio professionnel V1 — Challenge Automne 2026\n\nSéance S26 du 21 décembre 2026 · Pilotage : Prof. Abderrahman El Hisse · LN-IA.\n\n**Statut : V1 À VALIDER.** Portfolio du dispositif réel ; aucun acquis individuel, témoignage ou résultat commercial inventé.\n\n'+parts.map((p,i)=>`## ${i+1}. ${p.title}\n\n${p.text}\n\nSources : ${p.refs.map(link).join(' · ')}\n${i===8?'\n| Preuve | Module | Compétence documentée | Limite |\n|---|---|---|---|\n'+index:''}`).join('\n\n')+'\n\n## Provenance de la reprise\n\nLes copies S25 v1.1.0 conservent leurs dates. [Manifeste S25](../sources-s25/synchronisation.json). La nouvelle recette porte sur cette démonstration S26, pas sur les anciens sites.\n'
+const casesMarkdown=productionCases.map(c=>`### ${c.title}\n\n${c.facts.map(([label,text])=>`**${label} :** ${text}`).join('\n\n')}\n\nPièces consultables : ${c.refs.map(link).join(' · ')}`).join('\n\n')
+const portfolio='# Portfolio professionnel V1 — Challenge Automne 2026\n\nSéance S26 du 21 décembre 2026 · Pilotage : Prof. Abderrahman El Hisse · LN-IA.\n\n**Statut : V1 À VALIDER.** Portfolio du dispositif réel ; aucun acquis individuel, témoignage ou résultat commercial inventé.\n\n'+parts.map((p,i)=>`## ${i+1}. ${p.title}\n\n${p.text}\n\n${i===3?casesMarkdown+'\n\n':''}Sources : ${p.refs.map(link).join(' · ')}\n${i===8?'\n| Preuve | Module | Compétence documentée | Limite |\n|---|---|---|---|\n'+index:''}`).join('\n\n')+'\n\n## Provenance de la reprise\n\nLes copies S25 v1.1.0 conservent leurs dates. [Manifeste S25](../sources-s25/synchronisation.json). La nouvelle recette porte sur cette démonstration S26, pas sur les anciens sites.\n'
 await write('01-portfolio-professionnel-v1.md',portfolio)
 await write('02-preuve-26.md',`# Preuve 26 — Construire le portfolio professionnel
 
@@ -93,4 +94,50 @@ Le corpus complet du Challenge n’est pas réaudité. Les recettes historiques 
 
 EN ATTENTE : le pilote doit relire le récit, la justesse des contributions et les limites, puis confirmer ou refuser la validation et la publication.
 `)
-console.log('Six livrables S26 générés ; validation humaine conservée en attente.')
+console.log('Sept livrables S26 générés ; validation humaine conservée en attente.')
+
+await write('07-fiche-relecture-pilote.md',`# Fiche de relecture du pilote — S26
+
+Séance du 21 décembre 2026. Statut : À RENSEIGNER PAR LE PILOTE.
+
+## Validation déjà acquise
+
+Le README autonome a été validé par le pilote. La production locale est autorisée. Cette fiche ne remet pas cette validation en question.
+
+## Documents à examiner
+
+- [Portfolio complet](01-portfolio-professionnel-v1.md), notamment les trois réalisations de la partie 4.
+- [Matrice des dix preuves](04-matrice-competences-preuves.md).
+- [Preuve 26](02-preuve-26.md) et [rapport qualité](06-rapport-qualite.md).
+
+## Relecture du récit
+
+${parts.map((p,i)=>`- [ ] Partie ${i+1} — ${p.title} : contenu exact et utile pour le destinataire.`).join('\n')}
+
+## Relecture des trois réalisations
+
+${productionCases.map(c=>`- [ ] ${c.title} : besoin, action, contrôle, résultat et limite fidèles aux pièces ${c.refs.join(', ')}.`).join('\n')}
+
+## Contributions et preuves
+
+- [ ] Les contributions du pilote et de l’assistant sont décrites avec justesse.
+- [ ] Les dix références P01–P10 sont consultables ; les dates historiques sont conservées.
+- [ ] Aucun acquis individuel, témoignage ou résultat commercial n’est inventé.
+- [ ] Les avant/après P07 et P09 décrivent des changements de code sans leur attribuer de gain d’apprentissage.
+- [ ] Les limites des recettes historiques et des contrôles actuels sont explicites.
+- [ ] Les onze rubriques, la projection et le retour vers S26 conviennent à l’animation.
+
+## Corrections demandées
+
+À compléter : partie ou preuve concernée, correction attendue, décision après correction.
+
+## Décisions distinctes
+
+Validation pédagogique globale : EN ATTENTE.
+
+Décision du pilote : à renseigner (valider / demander des corrections).
+
+Publication autonome : NON AUTORISÉE dans le mandat local actuel. Une autorisation explicite distincte est nécessaire avant création du remote, push ou déploiement.
+
+Date et nom du validateur : à renseigner.
+`)

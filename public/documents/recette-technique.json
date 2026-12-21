@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21T16:01:48.267Z",
+  "date": "2026-12-21T16:24:43.476Z",
   "workshop": "http://127.0.0.1:4260/",
   "checks": [
     {
@@ -107,6 +107,18 @@
       "ok": true
     },
     {
+      "name": "Trois réalisations professionnelles détaillées",
+      "ok": true
+    },
+    {
+      "name": "Quinze informations de réalisation consultables",
+      "ok": true
+    },
+    {
+      "name": "Fiche de relecture sans validation présumée",
+      "ok": true
+    },
+    {
       "name": "Source disponible documents/01-portfolio-professionnel-v1.md",
       "ok": true
     },
@@ -156,6 +168,10 @@
     },
     {
       "name": "Source disponible documents/05-journal-suivi.md",
+      "ok": true
+    },
+    {
+      "name": "Source disponible documents/07-fiche-relecture-pilote.md",
       "ok": true
     },
     {

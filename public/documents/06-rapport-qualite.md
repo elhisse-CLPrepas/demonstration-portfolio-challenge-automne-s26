@@ -10,9 +10,9 @@ Le script npm run check vérifie la compilation, les dix preuves, les neuf parti
 
 ## Recette navigateur actuelle
 
-Date : 2026-12-21T16:01:48.267Z.
+Date : 2026-12-21T16:24:43.476Z.
 
-63 contrôles conformes sur 63.
+67 contrôles conformes sur 67.
 
 | Contrôle | Résultat |
 |---|---|
@@ -42,6 +42,9 @@ Date : 2026-12-21T16:01:48.267Z.
 | Onze navigations séquentielles | CONFORME |
 | Validation humaine en attente | CONFORME |
 | Dix identifiants uniques | CONFORME |
+| Trois réalisations professionnelles détaillées | CONFORME |
+| Quinze informations de réalisation consultables | CONFORME |
+| Fiche de relecture sans validation présumée | CONFORME |
 | Source disponible documents/01-portfolio-professionnel-v1.md | CONFORME |
 | Source disponible documents/02-preuve-26.md | CONFORME |
 | Source disponible documents/04-matrice-competences-preuves.md | CONFORME |
@@ -55,6 +58,7 @@ Date : 2026-12-21T16:01:48.267Z.
 | Source disponible pilotage/AGENTS.md | CONFORME |
 | Source disponible documents/06-rapport-qualite.md | CONFORME |
 | Source disponible documents/05-journal-suivi.md | CONFORME |
+| Source disponible documents/07-fiche-relecture-pilote.md | CONFORME |
 | Source disponible sources-s25/preuves/P01.md | CONFORME |
 | Source disponible sources-s25/preuves/P03.md | CONFORME |
 | Source disponible sources-s25/preuves/P04.md | CONFORME |
