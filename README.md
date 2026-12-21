@@ -41,3 +41,11 @@ Le code source est local ; la publication ne constitue pas une validation pédag
 ## Ressources et droits
 
 Logo et affiche LN-IA fournis par le pilote. Polices Inter et Barlow Condensed avec licences OFL conservées dans `src/fonts/`. Les extraits S25 gardent leurs références et limites. Aucun accès aux fichiers privés du Challenge n’est nécessaire pour consulter cette présentation.
+
+## Versionnement distant autorisé
+
+Le 21 décembre 2026, le pilote a demandé le commit local propre puis le versionnement distant de cette démonstration. Destination retenue : [elhisse-CLPrepas/demonstration-portfolio-challenge-automne-s26](https://github.com/elhisse-CLPrepas/demonstration-portfolio-challenge-automne-s26).
+
+Cette autorisation porte sur le dépôt et ses sources. La validation pédagogique reste en attente ; le workflow Pages conserve son déclenchement manuel. Les métadonnées de brouillon et les limitations d’indexation sont conservées jusqu’à la décision de publication du site.
+
+Le dépôt de l’atelier parent et ses fichiers non suivis sont indépendants de ce versionnement.

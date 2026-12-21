@@ -56,3 +56,9 @@ Ne jamais écrire « validé par le pilote », « publié » ou « prêt pour la
 Validation du README autonome : VALIDÉ, décision explicite du pilote reçue dans la conversation. Initialisation et reprise de la production locale : AUTORISÉES. Conserver cette décision dans le journal et le README de l’atelier sans la redemander.
 
 Validation pédagogique globale du portfolio et accord de publication : EN ATTENTE. La commande de production prépare les fichiers et enregistre ses contrôles ; elle ne réalise aucun commit automatique, remote, push ou déploiement.
+
+## Autorisation de versionnement distant — 21 décembre 2026
+
+Le pilote autorise explicitement le commit local propre puis le versionnement distant de la démonstration sur GitHub. Cette décision autorise la création du dépôt autonome, la configuration de `origin` et le push normal de `main`.
+
+La validation pédagogique du portfolio reste en attente. Le workflow Pages reste manuel ; aucune mise en ligne du site ni indexation publique n’est déclenchée par ce versionnement.

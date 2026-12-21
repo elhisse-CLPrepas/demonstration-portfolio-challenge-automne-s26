@@ -10,7 +10,7 @@ Le script npm run check vérifie la compilation, les dix preuves, les neuf parti
 
 ## Recette navigateur actuelle
 
-Date : 2026-12-21T16:24:43.476Z.
+Date : 2026-12-21T16:33:55.927Z.
 
 67 contrôles conformes sur 67.
 

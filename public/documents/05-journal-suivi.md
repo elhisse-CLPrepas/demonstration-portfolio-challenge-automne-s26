@@ -104,3 +104,32 @@ Prochaine décision : le pilote relit le portfolio et les limites puis confirme 
 - Rapport qualité et mesures techniques actualisés ; les recettes historiques restent datées.
 - README autonome : VALIDÉ. Validation pédagogique globale : EN ATTENTE.
 - Aucun remote, commit automatique, push ou déploiement exécuté.
+
+
+## 21 décembre 2026 à 17:30:59 — reprise autorisée
+
+- Phase 0 : reprise EN COURS depuis les trois fichiers de pilotage.
+- README autonome : VALIDÉ par le pilote le 21 décembre 2026 ; validation acquise.
+- Initialisation et production locales : AUTORISÉES.
+- Validation pédagogique globale : EN ATTENTE. Publication : NON AUTORISÉE.
+- Les modifications présentes et les fichiers du pilote sont conservés.
+
+
+## 21 décembre 2026 à 17:34:09 — contrôles de reprise terminés
+
+- Phases locales de production et d’intégration : TERMINÉES.
+- Recette démonstration : 67 contrôles conformes.
+- Recette atelier : 62 contrôles conformes.
+- Rapport qualité et mesures techniques actualisés ; les recettes historiques restent datées.
+- README autonome : VALIDÉ. Validation pédagogique globale : EN ATTENTE.
+- Aucun remote, commit automatique, push ou déploiement exécuté.
+
+## 21 décembre 2026 — versionnement local et distant autorisé
+
+- Fuseau : Africa/Casablanca. Phase : versionnement. État : EN COURS.
+- Décision reçue du pilote : commit local propre puis versionnement distant de la démonstration.
+- Dernières recettes : 67 contrôles démonstration et 62 contrôles atelier conformes ; leurs rapports actualisés sont conservés.
+- Action : intégrer les derniers rapports, conserver les dix preuves et préparer un push normal de main vers le dépôt autonome prévu.
+- Écart constaté : aucun remote autonome existant ; création nécessaire.
+- Validation pédagogique : EN ATTENTE. Déploiement Pages : NON EXÉCUTÉ.
+- Prochaine action : vérifier le commit local et l’égalité avec la branche distante après push.
