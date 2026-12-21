@@ -133,3 +133,13 @@ Prochaine décision : le pilote relit le portfolio et les limites puis confirme 
 - Écart constaté : aucun remote autonome existant ; création nécessaire.
 - Validation pédagogique : EN ATTENTE. Déploiement Pages : NON EXÉCUTÉ.
 - Prochaine action : vérifier le commit local et l’égalité avec la branche distante après push.
+
+## 21 décembre 2026 — adaptation du transport Git
+
+- Fuseau : Africa/Casablanca. Phase : versionnement. État : EN COURS.
+- Dépôt GitHub autonome créé à la destination prévue.
+- Premier push direct refusé : format SHA-256 local non accepté par le distant.
+- Correction : script scripts/publier-github.ps1, export de main vers un dépôt nu SHA-1 ignoré, push normal et vérification de la référence distante.
+- L’historique source reste en SHA-256 ; les identifiants des commits distants seront différents.
+- Prochaine action : vérifier les fichiers et les parents des commits des deux historiques après le push.
+- Pages : NON DÉPLOYÉ. Validation pédagogique : EN ATTENTE.

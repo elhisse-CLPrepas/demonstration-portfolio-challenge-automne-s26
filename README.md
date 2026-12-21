@@ -49,3 +49,13 @@ Le 21 décembre 2026, le pilote a demandé le commit local propre puis le versio
 Cette autorisation porte sur le dépôt et ses sources. La validation pédagogique reste en attente ; le workflow Pages conserve son déclenchement manuel. Les métadonnées de brouillon et les limitations d’indexation sont conservées jusqu’à la décision de publication du site.
 
 Le dépôt de l’atelier parent et ses fichiers non suivis sont indépendants de ce versionnement.
+
+### Pousser depuis ce dépôt Windows
+
+Le dépôt source local est SHA-256. Le serveur GitHub de ce dépôt exige SHA-1 ; le push direct est incompatible. Utiliser :
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/publier-github.ps1
+```
+
+Ce script exige un dépôt propre, convertit l’historique de `main` dans un dépôt nu SHA-1 exclu de Git, puis pousse sans force et vérifie la référence distante. Les identifiants de commits diffèrent entre les deux formats ; le contenu des fichiers et la succession des commits sont conservés. Le script ne déclenche pas le workflow Pages manuel.
