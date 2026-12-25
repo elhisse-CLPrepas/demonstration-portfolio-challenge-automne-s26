@@ -1,7 +1,8 @@
+import { validationS26 } from './validation.js'
 export const project = {
   title:'Synthétiser et construire le portfolio professionnel',
   subtitle:'Le cas réel du Challenge 100 Jours LN-IA — Automne 2026',
-  date:'21 décembre 2026', status:'Portfolio V1 — à relire',
+  date:'21 décembre 2026', status:`Contenu du portfolio V1 validé le ${validationS26.dateLabel}`,
   proposedRepo:'demonstration-portfolio-challenge-automne-s26',
   workshop:'https://elhisse-clprepas.github.io/atelier-seance-26-ln-ia/#demonstration',
 }
@@ -25,7 +26,7 @@ export const parts = [
   {title:'Une progression avant/après',text:'Pour la palette S25, le fichier src/styles.css est conservé aux commits 0bf2b15 et 04fe206. Le diff montre le passage d’un fond sombre à la palette claire LN-IA. P09 ajoute un autre exemple, comportemental : le bouton de mise à jour exige un worker en attente et un contrôleur actif. Ces corrections documentent le code ; elles ne mesurent pas un gain d’apprentissage.',refs:['P07','P09']},
   {title:'Ma méthode de travail avec l’IA',text:'Le pilote définit le besoin et décide de l’usage pédagogique. L’assistant examine le corpus disponible, propose la synthèse et prépare les fichiers et le code. Les contrôles techniques rendent le résultat inspectable. Les contributions détaillées aux réalisations historiques restent celles que leurs sources permettent d’établir ; elles ne sont pas déduites du seul propriétaire Git.',refs:['P02','P06','P10']},
   {title:'Ce que les réalisations documentent',text:'Les pièces documentent la conception d’ateliers, l’organisation des versions, la qualification des résultats et la correction de supports. Pour affirmer « je sais refaire », chaque candidat doit expliquer puis reproduire une action sur ses propres productions. Cette démonstration ne certifie aucun acquis individuel.',refs:['P01','P02','P05','P07']},
-  {title:'Ma prochaine étape professionnelle',text:'Soumettre ce portfolio au pilote, intégrer ses corrections, puis préparer pour S27 du 25 décembre une production à démontrer, un avant/après et trois messages essentiels. La publication autonome est autorisée par le pilote ; la validation pédagogique reste en attente et aucune observation d’animation ou de participant n’est inventée.',refs:['P07','P09']},
+  {title:'Ma prochaine étape professionnelle',text:'À la suite de la validation du contenu reçue le 25 décembre 2026, préparer pour S27 une production à démontrer, un avant/après et trois messages essentiels. Appliquer la méthode à des preuves personnelles et consigner toute correction ultérieure. Aucune observation d’animation ou de participant n’est inventée.',refs:['P07','P09']},
   {title:'Index unique de mes preuves',text:'Dix preuves couvrent les Modules 01 à 07. L’index ci-dessous relie chaque identifiant à sa compétence, à sa source incluse et à sa limite. Les références historiques des fiches conservent leurs dates.',refs:proofs.map(p=>p.id)},
 ]
 export const rubrics = [

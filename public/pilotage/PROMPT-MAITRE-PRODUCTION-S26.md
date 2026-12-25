@@ -51,3 +51,11 @@ Lis le dernier journal, vérifie les sorties et poursuis au premier point incomp
 ## Reprise autorisée — 21 décembre 2026
 
 Le README du projet autonome est validé par le pilote. Reprendre les phases locales 0 à 7 et actualiser le README de l’atelier, le journal et les contrôles ; ne pas demander à nouveau la validation de ce README. La commande `npm run production:s26` initialise les dépendances nécessaires et exécute la reconstruction, la synchronisation et les recettes locales. Elle ne remplace pas la relecture du récit par le pilote et ne déclenche pas la phase 8 de publication.
+
+## Décision actuelle du pilote — 25 décembre 2026
+
+**Validation pédagogique du contenu : VALIDÉE.** Décision explicite du Prof. Abderrahman El Hisse, reçue dans la conversation du 25 décembre 2026, fuseau Africa/Casablanca.
+
+Le contenu de la démonstration réelle S26 et le portfolio du dispositif sont validés. Les décisions antérieures, les preuves P01–P10 et leurs dates sont conservées. Cette validation ne certifie aucun acquis individuel et ne remplace pas la recette technique de chaque révision. La publication GitHub Pages est déjà autorisée et réalisée ; elle reste distincte de la décision pédagogique.
+
+Cette décision complète les instructions historiques ci-dessus et remplace leur état « en attente » pour le contenu actuel. Ne pas redemander cette validation ni la réinitialiser lors d’une reprise. Préparer S27, contrôler les révisions et consigner les changements dans le journal. Référence actuelle : `src/validation.js` et `public/documents/09-validation-contenu-s26.md`.

@@ -2,7 +2,7 @@
 
 Séance S26 du 21 décembre 2026 · Pilotage : Prof. Abderrahman El Hisse · LN-IA.
 
-**Statut : V1 À VALIDER.** Portfolio du dispositif réel ; aucun acquis individuel, témoignage ou résultat commercial inventé.
+**Statut : CONTENU V1 VALIDÉ PAR LE PILOTE LE 25 DÉCEMBRE 2026.** Portfolio du dispositif réel ; aucun acquis individuel, témoignage ou résultat commercial inventé.
 
 ## 1. Mon activité ou mon projet
 
@@ -97,7 +97,7 @@ Sources : [P01](../sources-s25/preuves/P01.md) · [P02](../sources-s25/preuves/P
 
 ## 8. Ma prochaine étape professionnelle
 
-Soumettre ce portfolio au pilote, intégrer ses corrections, puis préparer pour S27 du 25 décembre une production à démontrer, un avant/après et trois messages essentiels. La publication autonome est autorisée par le pilote ; la validation pédagogique reste en attente et aucune observation d’animation ou de participant n’est inventée.
+À la suite de la validation du contenu reçue le 25 décembre 2026, préparer pour S27 une production à démontrer, un avant/après et trois messages essentiels. Appliquer la méthode à des preuves personnelles et consigner toute correction ultérieure. Aucune observation d’animation ou de participant n’est inventée.
 
 Sources : [P07](../sources-s25/preuves/P07.md) · [P09](../sources-s25/preuves/P09.md)
 

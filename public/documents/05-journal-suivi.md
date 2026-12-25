@@ -188,3 +188,24 @@ Prochaine décision : le pilote relit le portfolio et les limites puis confirme 
 - Fichiers : rapport 08 de publication, mesures publiques datées, script autonome de recette et dépendance Playwright fixée.
 - Validation pédagogique globale : EN ATTENTE. Publication du site : RÉALISÉE.
 - Prochaine action : synchroniser la clôture documentaire et son lien de présentation, puis vérifier le dernier déploiement.
+
+## 25 décembre 2026 — validation explicite du contenu
+
+- Fuseau : Africa/Casablanca. Phase : décision humaine et cohérence documentaire. État : DÉCISION REÇUE ; mise à jour EN COURS.
+- Pilote : Prof. Abderrahman El Hisse. Origine : instruction explicite dans la conversation.
+- Validation pédagogique du contenu : VALIDÉE, le 25 décembre 2026.
+- Périmètre : contenu de la démonstration réelle S26, portfolio du dispositif en neuf parties, dix preuves présentées avec leurs limites, méthode, conducteur et Preuve 26.
+- La décision ne certifie aucun acquis individuel et ne remplace pas les recettes techniques des futures révisions.
+- Fichiers concernés : README, src/validation.js, données et interface, générateurs, Preuve 26, rapport qualité, fiche du pilote, document 09 et consignes de reprise.
+- Les anciennes décisions, recettes et affiches restent datées et conservées comme historiques.
+- Prochaine action : compiler, exécuter la recette de validation, synchroniser la copie S26 et consigner les contrôles.
+
+## 25 décembre 2026 — cohérence documentaire contrôlée
+
+- Fuseau : Africa/Casablanca. Phase : propagation de la décision et recette. État : TERMINÉ.
+- Validation pédagogique du contenu : VALIDÉE le 25 décembre 2026 par le pilote, décision explicite conservée dans src/validation.js et le document 09.
+- Contrôles exécutés : build autonome conforme, 83 contrôles Pages locaux, 69 contrôles de démonstration intégrée et 62 contrôles d’atelier conformes.
+- Le README, le portfolio, la Preuve 26, le conducteur, le rapport qualité, la fiche de décision, les consignes et les générateurs reprennent le statut actuel.
+- La copie intégrée est reconstruite. Les anciens rapports et les sources des onze affiches sont préservés comme instantanés ; aucune preuve S25 modifiée.
+- Les tests sur appareils physiques et lecteur d’écran restent non exécutés. Aucun acquis individuel certifié.
+- Suite : préparer S27 et contrôler les évolutions ultérieures. La publication utilise le workflow autorisé existant.

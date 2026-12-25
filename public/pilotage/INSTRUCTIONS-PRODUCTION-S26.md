@@ -75,3 +75,11 @@ Proposer **VERSION LOCALE CONTRÔLÉE — À VALIDER** uniquement avec des résu
 Le pilote a explicitement validé `demonstration-portfolio-s26/README.md` et demandé la mise à jour du README de l’atelier ainsi que l’initialisation et la reprise de la production locale à partir des présents fichiers.
 
 Cette validation du README est acquise et ne doit pas être redemandée. La production et l’intégration locales sont autorisées. La validation pédagogique globale du portfolio et l’accord de publication restent en attente ; aucun remote, push ou déploiement ne fait partie de cette reprise.
+
+## Décision actuelle du pilote — 25 décembre 2026
+
+**Validation pédagogique du contenu : VALIDÉE.** Décision explicite du Prof. Abderrahman El Hisse, reçue dans la conversation du 25 décembre 2026, fuseau Africa/Casablanca.
+
+Le contenu de la démonstration réelle S26 et le portfolio du dispositif sont validés. Les décisions antérieures, les preuves P01–P10 et leurs dates sont conservées. Cette validation ne certifie aucun acquis individuel et ne remplace pas la recette technique de chaque révision. La publication GitHub Pages est déjà autorisée et réalisée ; elle reste distincte de la décision pédagogique.
+
+Cette décision complète les instructions historiques ci-dessus et remplace leur état « en attente » pour le contenu actuel. Ne pas redemander cette validation ni la réinitialiser lors d’une reprise. Préparer S27, contrôler les révisions et consigner les changements dans le journal. Référence actuelle : `src/validation.js` et `public/documents/09-validation-contenu-s26.md`.

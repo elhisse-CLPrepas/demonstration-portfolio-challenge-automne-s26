@@ -1,3 +1,4 @@
+import {validationS26,validationLabel} from '../src/validation.js'
 import {chromium} from 'playwright'
 import assert from 'node:assert/strict'
 import {mkdir,writeFile} from 'node:fs/promises'
@@ -26,6 +27,9 @@ try {
   check('Repère '+expected[i],s.repere.includes(`${String(i+1).padStart(2,'0')} / 11`))
   check('Pagination '+expected[i],JSON.stringify(s.links)===JSON.stringify([...(i?['#'+sections[i-1].id]:[]),...(i<10?['#'+sections[i+1].id]:[])]))
  }
+ check('Décision humaine datée',(await page.locator('#controle').innerText()).includes(validationS26.dateLabel)&&(await page.locator('#controle').innerText()).includes(validationLabel))
+ const decision=await (await context.request.get(new URL('documents/validation-s26.json',url).href)).json()
+ check('Décision publiée concordante',JSON.stringify(decision)===JSON.stringify(validationS26))
  check('Neuf parties du portfolio',await page.locator('[data-portfolio-part]').count()===9)
  check('Dix preuves uniques',await page.locator('.proof').evaluateAll(nodes=>nodes.length===10&&new Set(nodes.map(n=>n.dataset.proof)).size===10))
  check('Trois réalisations détaillées',await page.locator('[data-production-case]').count()===3)
@@ -94,7 +98,7 @@ try {
  check('Aucune ressource en erreur',failed.length===0)
  await writeFile(`rapports/contrastes-pages-s26-${label}.json`,JSON.stringify(contrast,null,2)+'\n')
 }finally{
- await writeFile(`rapports/recette-pages-s26-${label}.json`,JSON.stringify({url,date:new Date().toISOString(),checks,errors,failed,validationPedagogique:'EN ATTENTE'},null,2)+'\n')
+ await writeFile(`rapports/recette-pages-s26-${label}.json`,JSON.stringify({url,date:new Date().toISOString(),checks,errors,failed,validationPedagogique:validationS26.status,decisionDate:validationS26.date},null,2)+'\n')
  await browser.close()
 }
 console.log(`${checks.length} contrôles Pages conformes (${label}).`)

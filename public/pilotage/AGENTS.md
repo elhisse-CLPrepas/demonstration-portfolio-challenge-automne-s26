@@ -68,3 +68,11 @@ La validation pédagogique du portfolio reste en attente. Le workflow Pages rest
 Le pilote demande explicitement la configuration et la publication GitHub Pages de la démonstration. Cette instruction autorise les métadonnées publiques, l’indexation, l’activation de Pages, le push de la configuration et le déclenchement manuel du workflow, puis la recette publique. La validation pédagogique globale reste EN ATTENTE.
 
 Pour ce dépôt autonome : source SHA-256, copie de publication SHA-1. Utiliser scripts/publier-github.ps1, qui vérifie les fichiers et la filiation avant le push. La règle de conversion inverse du dépôt parent concerne uniquement l’atelier.
+
+## Décision actuelle du pilote — 25 décembre 2026
+
+**Validation pédagogique du contenu : VALIDÉE.** Décision explicite du Prof. Abderrahman El Hisse, reçue dans la conversation du 25 décembre 2026, fuseau Africa/Casablanca.
+
+Le contenu de la démonstration réelle S26 et le portfolio du dispositif sont validés. Les décisions antérieures, les preuves P01–P10 et leurs dates sont conservées. Cette validation ne certifie aucun acquis individuel et ne remplace pas la recette technique de chaque révision. La publication GitHub Pages est déjà autorisée et réalisée ; elle reste distincte de la décision pédagogique.
+
+Cette décision complète les instructions historiques ci-dessus et remplace leur état « en attente » pour le contenu actuel. Ne pas redemander cette validation ni la réinitialiser lors d’une reprise. Préparer S27, contrôler les révisions et consigner les changements dans le journal. Référence actuelle : `src/validation.js` et `public/documents/09-validation-contenu-s26.md`.

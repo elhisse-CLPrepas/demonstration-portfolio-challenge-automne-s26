@@ -1,10 +1,10 @@
 # Fiche de relecture du pilote — S26
 
-Séance du 21 décembre 2026. Statut : À RENSEIGNER PAR LE PILOTE.
+Séance du 21 décembre 2026. Statut : VALIDATION DU CONTENU REÇUE le 25 décembre 2026.
 
 ## Validation déjà acquise
 
-Le README autonome a été validé par le pilote. La production locale est autorisée. Cette fiche ne remet pas cette validation en question.
+Le README autonome a été validé par le pilote. La production locale est autorisée. Le contenu de la démonstration réelle est également validé par instruction explicite du pilote le 25 décembre 2026. La grille ci-dessous est conservée pour les révisions futures ; elle ne prétend pas documenter un cochage individuel des critères.
 
 ## Documents à examiner
 
@@ -41,14 +41,14 @@ Le README autonome a été validé par le pilote. La production locale est autor
 
 ## Corrections demandées
 
-À compléter : partie ou preuve concernée, correction attendue, décision après correction.
+Aucune correction supplémentaire n’est demandée dans cette instruction de validation. Consigner ici les demandes ultérieures avec leur date.
 
 ## Décisions distinctes
 
-Validation pédagogique globale : EN ATTENTE.
+Validation pédagogique du contenu : VALIDÉE.
 
-Décision du pilote : à renseigner (valider / demander des corrections).
+Décision du pilote : contenu pédagogique de la démonstration réelle S26 VALIDÉ le 25 décembre 2026. [Décision détaillée](09-validation-contenu-s26.md).
 
 Publication autonome GitHub Pages : AUTORISÉE par le pilote le 21 décembre 2026. Cette autorisation ne vaut pas validation pédagogique du portfolio.
 
-Date et nom du validateur : à renseigner.
+Date : 25 décembre 2026. Validateur : Prof. Abderrahman El Hisse — pilote LN-IA.

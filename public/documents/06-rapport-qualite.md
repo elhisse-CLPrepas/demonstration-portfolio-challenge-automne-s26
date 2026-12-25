@@ -2,13 +2,13 @@
 
 ## État
 
-README autonome validé par le pilote le 21 décembre 2026 ; production locale autorisée. La version complète du portfolio reste à relire. Validation pédagogique globale : EN ATTENTE. Publication GitHub Pages : AUTORISÉE par le pilote le 21 décembre 2026.
+Validation pédagogique du contenu : VALIDÉE. Décision de Prof. Abderrahman El Hisse — pilote LN-IA, reçue le 25 décembre 2026 (Africa/Casablanca). [Décision détaillée](09-validation-contenu-s26.md). README initial validé le 21 décembre 2026 ; site publié séparément. La validation ne remplace pas les contrôles de chaque révision.
 
 ## Contrôles documentaires et de build
 
 Le script npm run check vérifie la compilation, les dix preuves, les neuf parties, les onze rubriques, les liens Markdown locaux et les empreintes des copies héritées. Son exécution réelle est consignée dans le rapport de livraison.
 
-## Recette navigateur actuelle
+## Recette technique historique conservée
 
 Date : 2026-12-21T16:33:55.927Z.
 
@@ -86,7 +86,7 @@ Date : 2026-12-21T16:33:55.927Z.
 
 [Mesures structurées](recette-technique.json).
 
-## Recette préalable à GitHub Pages
+## Recette Pages historique conservée
 
 80 contrôles conformes sur 80, exécutés le 2026-12-21T17:07:38.326Z. [Mesures de la recette Pages locale](recette-pages-locale.json). Bureau, mobile, rubriques actives, contrats, paginations, Projection, documents et contrastes des zones sombres ont été contrôlés.
 
@@ -96,4 +96,8 @@ Le corpus complet du Challenge n’est pas réaudité. Les recettes historiques 
 
 ## Décision humaine
 
-EN ATTENTE : le pilote doit relire le récit, la justesse des contributions et les limites, puis confirmer ou refuser la validation pédagogique. La publication GitHub Pages a été autorisée séparément.
+Validation pédagogique du contenu : VALIDÉE. Décision de Prof. Abderrahman El Hisse — pilote LN-IA, reçue le 25 décembre 2026 (Africa/Casablanca). La présente mise à jour consigne une décision humaine explicite, indépendamment des anciennes recettes. Les observations et limites historiques restent datées. [Décision et périmètre](09-validation-contenu-s26.md).
+
+## Recette de la révision validée
+
+Date d’exécution : 2026-12-25T18:04:09.721Z. 83 contrôles conformes sur 83. Les mesures actuelles sont conservées dans [la recette de validation](recette-validation-locale.json). Ce contrôle technique ne change pas la date de la décision humaine.

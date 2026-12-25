@@ -1,3 +1,4 @@
+import {validationS26,validationLabel} from '../src/validation.js'
 ﻿import {readFile,access} from 'node:fs/promises'
 import {createHash} from 'node:crypto'
 import path from 'node:path'
@@ -10,7 +11,7 @@ for(const file of manifest.files) {
  if(createHash('sha256').update(bytes).digest('hex')!==file.sha256) throw Error(`Source modifiée : ${file.path}`)
 }
 let count=0
-for(const name of ['01-portfolio-professionnel-v1.md','02-preuve-26.md','03-conducteur-seance.md','04-matrice-competences-preuves.md','05-journal-suivi.md','06-rapport-qualite.md','07-fiche-relecture-pilote.md','08-publication-github-pages.md']) {
+for(const name of ['01-portfolio-professionnel-v1.md','02-preuve-26.md','03-conducteur-seance.md','04-matrice-competences-preuves.md','05-journal-suivi.md','06-rapport-qualite.md','07-fiche-relecture-pilote.md','08-publication-github-pages.md','09-validation-contenu-s26.md']) {
  const target=path.resolve('dist/documents',name)
  const text=await readFile(target,'utf8')
  for(const [,href] of text.replace(/```[\s\S]*?```/g,'').matchAll(/\]\(([^)]+)\)/g)) {
@@ -38,6 +39,9 @@ for(const c of productionCases) {
  if(!portfolio.includes(`### ${c.title}`)||c.facts.length!==5||c.refs.some(id=>!proofs.some(p=>p.id===id))) throw Error(`Réalisation incomplète : ${c.id}`)
 }
 const review=await readFile('dist/documents/07-fiche-relecture-pilote.md','utf8')
-if(!review.includes('Validation pédagogique globale : EN ATTENTE.')) throw Error('Décision humaine altérée')
+if(!review.includes(validationLabel)||!review.includes(validationS26.dateLabel))throw Error('Décision humaine absente ou incohérente')
+const decision=JSON.parse(await readFile('dist/documents/validation-s26.json','utf8'))
+if(JSON.stringify(decision)!==JSON.stringify(validationS26))throw Error('Décision publiée différente de la source')
+if(!portfolio.includes('CONTENU V1 VALIDÉ PAR LE PILOTE LE 25 DÉCEMBRE 2026'))throw Error('Statut du portfolio incohérent')
 
 if(productionCases.some(c=>JSON.stringify(c).includes("?"))||review.includes("?")) throw Error("Encodage des nouveaux textes incorrect")

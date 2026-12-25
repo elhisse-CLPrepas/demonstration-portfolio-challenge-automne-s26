@@ -1,3 +1,4 @@
+import {validationS26,validationLabel,validationNotice} from '../src/validation.js'
 import {readFile,writeFile,access} from 'node:fs/promises'
 import {proofs,parts,productionCases} from '../src/data.js'
 const out='public/documents/'
@@ -5,7 +6,7 @@ const write=(name,text)=>writeFile(out+name,text.trim()+'\n')
 const link=id=>`[${id}](../sources-s25/preuves/${id}.md)`
 const index=proofs.map(p=>`| ${link(p.id)} | ${p.module} | ${p.skill} | ${p.limit} |`).join('\n')
 const casesMarkdown=productionCases.map(c=>`### ${c.title}\n\n${c.facts.map(([label,text])=>`**${label} :** ${text}`).join('\n\n')}\n\nPièces consultables : ${c.refs.map(link).join(' · ')}`).join('\n\n')
-const portfolio='# Portfolio professionnel V1 — Challenge Automne 2026\n\nSéance S26 du 21 décembre 2026 · Pilotage : Prof. Abderrahman El Hisse · LN-IA.\n\n**Statut : V1 À VALIDER.** Portfolio du dispositif réel ; aucun acquis individuel, témoignage ou résultat commercial inventé.\n\n'+parts.map((p,i)=>`## ${i+1}. ${p.title}\n\n${p.text}\n\n${i===3?casesMarkdown+'\n\n':''}Sources : ${p.refs.map(link).join(' · ')}\n${i===8?'\n| Preuve | Module | Compétence documentée | Limite |\n|---|---|---|---|\n'+index:''}`).join('\n\n')+'\n\n## Provenance de la reprise\n\nLes copies S25 v1.1.0 conservent leurs dates. [Manifeste S25](../sources-s25/synchronisation.json). La nouvelle recette porte sur cette démonstration S26, pas sur les anciens sites.\n'
+const portfolio='# Portfolio professionnel V1 — Challenge Automne 2026\n\nSéance S26 du 21 décembre 2026 · Pilotage : Prof. Abderrahman El Hisse · LN-IA.\n\n**Statut : CONTENU V1 VALIDÉ PAR LE PILOTE LE 25 DÉCEMBRE 2026.** Portfolio du dispositif réel ; aucun acquis individuel, témoignage ou résultat commercial inventé.\n\n'+parts.map((p,i)=>`## ${i+1}. ${p.title}\n\n${p.text}\n\n${i===3?casesMarkdown+'\n\n':''}Sources : ${p.refs.map(link).join(' · ')}\n${i===8?'\n| Preuve | Module | Compétence documentée | Limite |\n|---|---|---|---|\n'+index:''}`).join('\n\n')+'\n\n## Provenance de la reprise\n\nLes copies S25 v1.1.0 conservent leurs dates. [Manifeste S25](../sources-s25/synchronisation.json). La nouvelle recette porte sur cette démonstration S26, pas sur les anciens sites.\n'
 await write('01-portfolio-professionnel-v1.md',portfolio)
 await write('02-preuve-26.md',`# Preuve 26 — Construire le portfolio professionnel
 
@@ -35,9 +36,9 @@ Le pilote définit le mandat et décide de la validation. L’assistant prépare
 
 Les anciens sites, les acquisitions individuelles, les appareils physiques et le lecteur d’écran ne sont pas validés par ce travail. Aucune animation de séance n’est présumée réalisée.
 
-Validation pédagogique : EN ATTENTE.
-Accord de publication GitHub Pages : REÇU le 21 décembre 2026. Validation pédagogique distincte : EN ATTENTE.
-Prochaine action : relire le portfolio et sa cohérence avec les preuves, puis recevoir la décision du pilote.
+${validationNotice}
+Accord de publication GitHub Pages : REÇU le 21 décembre 2026 ; site déjà publié.
+Prochaine action : préparer S27 et appliquer la méthode aux preuves personnelles. [Décision détaillée](09-validation-contenu-s26.md).
 `)
 await write('04-matrice-competences-preuves.md',`# Matrice consolidée P01–P10 — S26\n\nDix preuves héritées de S25, Modules 01 à 07. Les résultats ci-dessous portent sur le dispositif.\n\n| Preuve | Module | Compétence documentée | Limite |\n|---|---|---|---|\n${index}\n\nL’appartenance au module est donnée par la provenance, pas par le numéro Pxx. Aucune autonomie individuelle ne se déduit de cette matrice.`)
 await write('03-conducteur-seance.md',`# Démonstration S26 — dix minutes
@@ -64,7 +65,7 @@ Quelle affirmation de votre paragraphe est étayée par une pièce consultable ?
 
 ## Clôture
 
-Version locale de la démonstration : à valider. Portfolio V1 prêt ne signifie pas prêt pour la finale.
+Contenu de la démonstration : validé par le pilote le 25 décembre 2026. [Décision](09-validation-contenu-s26.md). Cette validation ne certifie pas la préparation individuelle à la finale.
 `)
 try {await access(out+'05-journal-suivi.md')} catch {
  await write('05-journal-suivi.md',`# Journal de suivi S26\n\nFuseau : Africa/Casablanca.\n\n## 21 décembre 2026 — production locale\n\nMandat confirmé : version locale à valider d’abord.\n\n- Instructions, prompt maître et suivi qualité : rédigés.\n- Reprise du corpus S25 : copies conservées avec manifeste.\n- Portfolio et index : neuf parties et dix preuves.\n- Présentation Vite et intégration S26 : en cours de contrôle.\n- Validation pédagogique : EN ATTENTE.\n- Publication distante : NON EXÉCUTÉE.\n\nLes résultats de recette sont ajoutés après exécution. La prochaine décision appartient au pilote.`)
@@ -78,17 +79,17 @@ await write('06-rapport-qualite.md',`# Rapport qualité — Démonstration S26
 
 ## État
 
-README autonome validé par le pilote le 21 décembre 2026 ; production locale autorisée. La version complète du portfolio reste à relire. Validation pédagogique globale : EN ATTENTE. Publication GitHub Pages : AUTORISÉE par le pilote le 21 décembre 2026.
+${validationNotice} [Décision détaillée](09-validation-contenu-s26.md). README initial validé le 21 décembre 2026 ; site publié séparément. La validation ne remplace pas les contrôles de chaque révision.
 
 ## Contrôles documentaires et de build
 
 Le script npm run check vérifie la compilation, les dix preuves, les neuf parties, les onze rubriques, les liens Markdown locaux et les empreintes des copies héritées. Son exécution réelle est consignée dans le rapport de livraison.
 
-## Recette navigateur actuelle
+## Recette technique historique conservée
 
 ${report?`Date : ${report.date}.\n\n${checks.filter(c=>c.ok).length} contrôles conformes sur ${checks.length}.\n\n| Contrôle | Résultat |\n|---|---|\n${checks.map(c=>`| ${c.name} | ${c.ok?'CONFORME':'NON CONFORME'} |`).join('\n')}\n\n[Mesures structurées](recette-technique.json).`:'NON VÉRIFIÉ tant que la recette technique n’a pas été exécutée et consignée.'}
 
-## Recette préalable à GitHub Pages
+## Recette Pages historique conservée
 
 ${pagesReport?`${pagesReport.checks.filter(c=>c.ok).length} contrôles conformes sur ${pagesReport.checks.length}, exécutés le ${pagesReport.date}. [Mesures de la recette Pages locale](recette-pages-locale.json). Bureau, mobile, rubriques actives, contrats, paginations, Projection, documents et contrastes des zones sombres ont été contrôlés.`:'Recette Pages locale non consignée.'}
 
@@ -98,17 +99,17 @@ Le corpus complet du Challenge n’est pas réaudité. Les recettes historiques 
 
 ## Décision humaine
 
-EN ATTENTE : le pilote doit relire le récit, la justesse des contributions et les limites, puis confirmer ou refuser la validation pédagogique. La publication GitHub Pages a été autorisée séparément.
+${validationNotice} La présente mise à jour consigne une décision humaine explicite, indépendamment des anciennes recettes. Les observations et limites historiques restent datées. [Décision et périmètre](09-validation-contenu-s26.md).
 `)
-console.log('Sept livrables S26 générés ; validation humaine conservée en attente.')
+console.log('Livrables S26 générés ; décision humaine du 25 décembre 2026 conservée.')
 
 await write('07-fiche-relecture-pilote.md',`# Fiche de relecture du pilote — S26
 
-Séance du 21 décembre 2026. Statut : À RENSEIGNER PAR LE PILOTE.
+Séance du 21 décembre 2026. Statut : VALIDATION DU CONTENU REÇUE le 25 décembre 2026.
 
 ## Validation déjà acquise
 
-Le README autonome a été validé par le pilote. La production locale est autorisée. Cette fiche ne remet pas cette validation en question.
+Le README autonome a été validé par le pilote. La production locale est autorisée. Le contenu de la démonstration réelle est également validé par instruction explicite du pilote le 25 décembre 2026. La grille ci-dessous est conservée pour les révisions futures ; elle ne prétend pas documenter un cochage individuel des critères.
 
 ## Documents à examiner
 
@@ -135,15 +136,56 @@ ${productionCases.map(c=>`- [ ] ${c.title} : besoin, action, contrôle, résulta
 
 ## Corrections demandées
 
-À compléter : partie ou preuve concernée, correction attendue, décision après correction.
+Aucune correction supplémentaire n’est demandée dans cette instruction de validation. Consigner ici les demandes ultérieures avec leur date.
 
 ## Décisions distinctes
 
-Validation pédagogique globale : EN ATTENTE.
+${validationLabel}
 
-Décision du pilote : à renseigner (valider / demander des corrections).
+Décision du pilote : contenu pédagogique de la démonstration réelle S26 VALIDÉ le 25 décembre 2026. [Décision détaillée](09-validation-contenu-s26.md).
 
 Publication autonome GitHub Pages : AUTORISÉE par le pilote le 21 décembre 2026. Cette autorisation ne vaut pas validation pédagogique du portfolio.
 
-Date et nom du validateur : à renseigner.
+Date : ${validationS26.dateLabel}. Validateur : ${validationS26.decidedBy}.
 `)
+
+await write('09-validation-contenu-s26.md',`# Décision du pilote — validation du contenu S26
+
+${validationNotice}
+
+## Décision et provenance
+
+${validationS26.decision}
+
+Origine : ${validationS26.source}. Aucune validation n’est déduite de la seule compilation.
+
+## Périmètre
+
+${validationS26.scope} : récit professionnel en neuf parties, présentation des dix preuves P01–P10 et de leurs limites, méthode IA/humain, conducteur et Preuve 26.
+
+## Limites conservées
+
+${validationS26.limits.map(text=>'- '+text).join('\n')}
+
+Les cases de la grille de relecture ne sont pas cochées automatiquement. Les éventuels paragraphes saisis ensuite par un participant et les futures révisions ne sont pas validés par anticipation.
+
+## Repères chronologiques
+
+- 21 décembre 2026 : séance S26, validation initiale du README et autorisation de publication ; première mise en ligne documentée.
+- 25 décembre 2026 : validation explicite du contenu par le pilote.
+
+Les anciens rapports et affiches restent des instantanés historiques ; consulter la présente décision pour le statut actuel.
+
+## Suite
+
+Préparer le pitch S27, sélectionner une production, un avant/après et trois messages ; appliquer la méthode à des preuves personnelles.
+`)
+await writeFile(out+'validation-s26.json',JSON.stringify(validationS26,null,2)+'\n')
+let currentReport
+try{currentReport=JSON.parse(await readFile('rapports/recette-pages-s26-validation-locale.json','utf8'))}catch{try{currentReport=JSON.parse(await readFile(out+'recette-validation-locale.json','utf8'))}catch{}}
+if(currentReport){
+ const reportFile=out+'06-rapport-qualite.md'
+ const text=await readFile(reportFile,'utf8')
+ await writeFile(reportFile,text+`\n## Recette de la révision validée\n\nDate d’exécution : ${currentReport.date}. ${currentReport.checks.filter(c=>c.ok).length} contrôles conformes sur ${currentReport.checks.length}. Les mesures actuelles sont conservées dans [la recette de validation](recette-validation-locale.json). Ce contrôle technique ne change pas la date de la décision humaine.\n`)
+ await writeFile(out+'recette-validation-locale.json',JSON.stringify(currentReport,null,2)+'\n')
+}

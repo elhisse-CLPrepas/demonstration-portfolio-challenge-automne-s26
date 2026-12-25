@@ -26,3 +26,7 @@ Les recettes historiques du corpus conservent leurs dates. Aucun appareil physiq
 Validation pédagogique globale du portfolio : EN ATTENTE.
 
 Les mesures ci-dessus identifient la première publication vérifiée. Les déploiements de clôture ou suivants sont suivis dans GitHub Actions et dans les rapports de recette datés. La recette est rejouable depuis ce dépôt avec npm run recette:pages.
+
+## Actualisation du 25 décembre 2026
+
+Le contenu pédagogique est désormais validé par le pilote. [Décision actuelle et périmètre](09-validation-contenu-s26.md). Les chiffres, dates et états de la première publication ci-dessus restent historiques.

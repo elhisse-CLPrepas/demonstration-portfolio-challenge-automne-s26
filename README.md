@@ -1,12 +1,36 @@
-﻿# Démonstration réelle S26 — Portfolio professionnel
+# Démonstration réelle S26 — Portfolio professionnel
 
-Version locale à valider · 21 décembre 2026 · LN-IA.
+**Contenu pédagogique validé par le pilote le 25 décembre 2026 · LN-IA**
 
-La démonstration reprend le corpus réel S25 pour construire un portfolio en neuf parties, une Preuve 26, un index unique P01–P10 et une matrice consolidée. L’interface suit les onze rubriques normalisées LN-IA et utilise Vite 8.4.5, des ressources locales et un lecteur de documents chargé à la demande.
+## Validation du contenu reçue
 
-## Consulter
+Le Prof. Abderrahman El Hisse a explicitement validé le contenu de la démonstration réelle S26 et demandé d’inscrire cette décision dans le README, puis de poursuivre la mise à jour des autres fichiers du dossier.
 
-Node.js 24 requis. Double-cliquer sur `Lancer-Demonstration-S26.cmd`, ou exécuter :
+| Repère | Décision ou état |
+|---|---|
+| Séance S26 | 21 décembre 2026 |
+| Validation initiale du README | Reçue le 21 décembre 2026 |
+| Publication GitHub Pages | Autorisée et réalisée ; workflows manuels |
+| Validation pédagogique du contenu | **VALIDÉE le 25 décembre 2026** |
+| Origine de la décision | Instruction explicite du pilote dans la conversation |
+| Fuseau de référence | Africa/Casablanca |
+
+La décision porte sur le récit du dispositif, les neuf parties du portfolio, la présentation des dix preuves P01–P10 et de leurs limites, la méthode IA/humain, le conducteur et la Preuve 26. Elle ne certifie aucun acquis individuel et ne déclare pas une séance animée ni un appareil physique testé.
+
+Lire la [décision détaillée et son périmètre](public/documents/09-validation-contenu-s26.md). Le statut est défini dans [src/validation.js](src/validation.js), repris par les générateurs, les contrôles et l’interface. Il ne revient pas à « en attente » lors d’une compilation.
+
+## Présentation et livrables
+
+Cette démonstration reprend le corpus réel S25 pour construire un portfolio en neuf parties, une Preuve 26, un index unique P01–P10 et une matrice consolidée. L’interface suit les onze rubriques LN-IA, avec Vite, logo, polices locales et lecteur de documents accessible.
+
+- [Portfolio professionnel V1](public/documents/01-portfolio-professionnel-v1.md).
+- [Preuve 26](public/documents/02-preuve-26.md), [conducteur](public/documents/03-conducteur-seance.md) et [matrice](public/documents/04-matrice-competences-preuves.md).
+- [Journal de suivi](public/documents/05-journal-suivi.md), [rapport qualité](public/documents/06-rapport-qualite.md) et [fiche de décision du pilote](public/documents/07-fiche-relecture-pilote.md).
+- [Rapport de première publication](public/documents/08-publication-github-pages.md) et [validation actuelle](public/documents/09-validation-contenu-s26.md).
+
+## Consulter et contrôler en local
+
+Node.js 24 ou supérieur requis. Double-cliquer sur `Lancer-Demonstration-S26.cmd`, ou exécuter depuis ce dossier :
 
 ```powershell
 npm ci
@@ -14,11 +38,24 @@ npm run check
 npm start
 ```
 
-Présentation locale : http://127.0.0.1:4262. Le retour vers l’atelier local utilise http://127.0.0.1:4260/#demonstration. Garder la console du serveur ouverte ; Ctrl+C pour l’arrêter.
+Présentation : http://127.0.0.1:4262/ . Retour vers l’atelier local : http://127.0.0.1:4260/#demonstration . Laisser le serveur ouvert ; Ctrl+C pour l’arrêter.
 
-Les trois fichiers de pilotage sont dans `public/pilotage/`. Le portfolio et les autres livrables sont dans `public/documents/`. Les copies sources S25 sont dans `public/sources-s25/`, avec leur manifeste et leurs dates.
+Les fichiers de pilotage sont dans `public/pilotage/`, les livrables dans `public/documents/` et les sources historiques dans `public/sources-s25/` avec leur manifeste.
 
-## Intégration dans S26
+Pour rejouer la recette navigateur sur le serveur local actif :
+
+```powershell
+npx playwright install chromium
+npm run recette:pages -- http://127.0.0.1:4262/ validation-locale
+```
+
+Les captures et mesures actuelles vont dans `rapports/`, exclu de Git. `PLAYWRIGHT_CHROMIUM_EXECUTABLE` permet de choisir un navigateur installé. Recompiler ensuite actualise le rapport qualité à partir de cette recette, sans modifier les rapports historiques.
+
+## Navigation et intégration à S26
+
+- [Démonstration publique](https://elhisse-clprepas.github.io/demonstration-portfolio-challenge-automne-s26/).
+- [Présentation S26](https://elhisse-clprepas.github.io/atelier-seance-26-ln-ia/#demonstration).
+- [Carnet des dix questions](https://elhisse-clprepas.github.io/synthese-construction-portfolio-professionnel-S26/).
 
 Depuis la racine de l’atelier parent :
 
@@ -28,58 +65,34 @@ node scripts/synchroniser-portfolio-s26.mjs
 npm run check
 ```
 
-La copie générée dans `public/portfolio-s26/` utilise une base relative. Le paramètre fixe `?integre=1` active le lien de retour vers `../#demonstration`. Il ne permet pas de choisir une destination arbitraire. La présentation fonctionne dans le cadre S26 ou en grand.
+La copie `public/portfolio-s26/` utilise une base relative. Le paramètre fixe `?integre=1` active le retour `../#demonstration` sans accepter de destination arbitraire. La décision de validation accompagne cette copie.
 
-## Dépôt local et publication préparée
+## Historique, affiches et limites
 
-Dépôt proposé : `elhisse-CLPrepas/demonstration-portfolio-challenge-automne-s26`. Aucun dépôt distant, push ou publication n’est exécuté avant l’accord explicite du pilote. Le dépôt Git local est autonome ; node_modules, dist, caches et captures en sont exclus.
+La première publication du 21 décembre 2026 et ses 79 contrôles restent documentées dans le rapport 08 et ses mesures datées. Leur mention « validation en attente » décrit la situation de cette date ; le statut actuel est la décision du 25 décembre, dans le document 09.
 
-Le workflow Pages est préparé à déclenchement manuel uniquement. Après validation : confirmer le nom du dépôt et le format Git demandé par le serveur, configurer le remote, pousser sans force, activer Pages, adapter les métadonnées publiques et retirer noindex/Disallow si l’indexation est autorisée, puis lancer le workflow. La base prévue est `/demonstration-portfolio-challenge-automne-s26/`. Tester l’URL publique et le retour vers le site S26 avant de déclarer la publication terminée.
+Les onze affiches illustrées sont des synthèses historiques locales, distinctes des documents actualisés. Leurs images et les sources ayant servi à leur création sont conservées, avec empreintes et dates. La galerie indique le statut actuel séparément : les anciens textes intégrés aux images ne sont pas réécrits comme s’ils avaient été créés après validation. La validation du contenu ne vaut pas approbation individuelle de chaque illustration.
 
-Le code source est local ; la publication ne constitue pas une validation pédagogique ni une certification individuelle. Les recettes historiques P08/P09 restent distinctes des contrôles actuels.
+Aucun acquis individuel, résultat d’animation, test sur appareil physique ou test de lecteur d’écran n’est déduit de la validation. Les recettes P08/P09 ne sont pas rejouées par cette seule décision.
 
-## Ressources et droits
+## Versionnement et publication
 
-Logo et affiche LN-IA fournis par le pilote. Polices Inter et Barlow Condensed avec licences OFL conservées dans `src/fonts/`. Les extraits S25 gardent leurs références et limites. Aucun accès aux fichiers privés du Challenge n’est nécessaire pour consulter cette présentation.
+Dépôt autonome : [elhisse-CLPrepas/demonstration-portfolio-challenge-automne-s26](https://github.com/elhisse-CLPrepas/demonstration-portfolio-challenge-automne-s26). Le dépôt de l’atelier parent et ses fichiers non suivis restent indépendants.
 
-## Versionnement distant autorisé
-
-Le 21 décembre 2026, le pilote a demandé le commit local propre puis le versionnement distant de cette démonstration. Destination retenue : [elhisse-CLPrepas/demonstration-portfolio-challenge-automne-s26](https://github.com/elhisse-CLPrepas/demonstration-portfolio-challenge-automne-s26).
-
-Cette autorisation porte sur le dépôt et ses sources. La validation pédagogique reste en attente ; le workflow Pages conserve son déclenchement manuel. Les métadonnées de brouillon et les limitations d’indexation sont conservées jusqu’à la décision de publication du site.
-
-Le dépôt de l’atelier parent et ses fichiers non suivis sont indépendants de ce versionnement.
-
-### Pousser depuis ce dépôt Windows
-
-Le dépôt source local est SHA-256. Le serveur GitHub de ce dépôt exige SHA-1 ; le push direct est incompatible. Utiliser :
+Source locale : SHA-256 ; copie GitHub : SHA-1. Après les contrôles et un commit propre :
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts/publier-github.ps1
 ```
 
-Ce script exige un dépôt propre, convertit l’historique de `main` dans un dépôt nu SHA-1 exclu de Git, puis pousse sans force et vérifie la référence distante. Les identifiants de commits diffèrent entre les deux formats ; le contenu des fichiers et la succession des commits sont conservés. Le script ne déclenche pas le workflow Pages manuel.
+Le script convertit l’historique dans un dépôt nu exclu de Git, vérifie l’identité des contenus, pousse sans force et contrôle la référence distante. Les identifiants diffèrent entre formats. Le workflow Pages reste à déclenchement manuel sur `main`, après le push. Rejouer ensuite `npm run recette:pages` sur l’URL publique.
 
-## Publication GitHub Pages
+Le build public utilise `/demonstration-portfolio-challenge-automne-s26/`. Les métadonnées, le sitemap et robots.txt sont publics. Les prochaines révisions techniques restent à contrôler même après validation du contenu.
 
-Publication autorisée par le pilote le 21 décembre 2026. Adresse prévue : https://elhisse-clprepas.github.io/demonstration-portfolio-challenge-automne-s26/
+## Suite du travail
 
-Pages utilise GitHub Actions ; lancer manuellement le workflow pages.yml depuis main après les contrôles et le push via scripts/publier-github.ps1. La base Vite est /demonstration-portfolio-challenge-automne-s26/. Les métadonnées publiques, le sitemap et robots.txt sont inclus. La validation pédagogique du portfolio V1 reste distincte de la mise en ligne.
+Préparer S27 : une production à démontrer, un avant/après, trois messages essentiels et une prochaine étape réaliste. Conserver le journal et les décisions lors des corrections futures. Ne pas déduire de cette validation que chaque participant est prêt pour la finale.
 
-## Site en ligne et recette reproductible
+## Ressources et droits
 
-La première publication du 21 décembre 2026 a réussi : [ouvrir la démonstration](https://elhisse-clprepas.github.io/demonstration-portfolio-challenge-automne-s26/).
-
-Lire le [rapport de publication et ses limites](public/documents/08-publication-github-pages.md). La première recette publique comprend 79 contrôles conformes ; ses mesures datées sont conservées. La validation pédagogique globale reste en attente.
-
-Pour refaire la recette navigateur depuis ce dépôt autonome :
-
-```powershell
-npm ci
-npx playwright install chromium
-npm run recette:pages
-```
-
-Playwright est fixé dans les dépendances de développement. Pour réutiliser un navigateur déjà installé, définir PLAYWRIGHT_CHROMIUM_EXECUTABLE avec son chemin. Les captures et rapports de nouvelle exécution sont écrits dans rapports/ et exclus de Git. Le script accepte une URL et un libellé de rapport en arguments.
-
-Pour publier une révision contrôlée : commit propre, scripts/publier-github.ps1, puis déclenchement manuel de pages.yml sur main. Rejouer ensuite la recette publique.
+Logo et affiche LN-IA fournis par le pilote ; polices Inter et Barlow Condensed avec licences OFL locales. Les extraits S25 conservent leurs références et limites. Aucun accès aux dossiers privés du Challenge n’est nécessaire pour consulter cette présentation.

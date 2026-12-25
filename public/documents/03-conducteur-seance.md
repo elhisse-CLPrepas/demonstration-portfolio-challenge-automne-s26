@@ -22,4 +22,4 @@ Quelle affirmation de votre paragraphe est étayée par une pièce consultable ?
 
 ## Clôture
 
-Version locale de la démonstration : à valider. Portfolio V1 prêt ne signifie pas prêt pour la finale.
+Contenu de la démonstration : validé par le pilote le 25 décembre 2026. [Décision](09-validation-contenu-s26.md). Cette validation ne certifie pas la préparation individuelle à la finale.
