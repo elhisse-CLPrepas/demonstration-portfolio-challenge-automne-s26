@@ -5,7 +5,7 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 const path=p=>`${import.meta.env.BASE_URL}${p}`
 const integrated=new URLSearchParams(location.search).get('integre')==='1'
 const workshop=integrated?'../#demonstration':(['127.0.0.1','localhost'].includes(location.hostname)?'http://127.0.0.1:4260/#demonstration':project.workshop)
-const synthesis=['127.0.0.1','localhost'].includes(location.hostname)?'http://127.0.0.1:4263/':'https://elhisse-clprepas.github.io/synth-se-construction-portfolio-professionnel-S26/'
+const synthesis=['127.0.0.1','localhost'].includes(location.hostname)?'http://127.0.0.1:4263/':'https://elhisse-clprepas.github.io/synthese-construction-portfolio-professionnel-S26/'
 const fileLink=(file,title)=>`<a href="${path(file)}" download>${esc(title)} ↓</a>`
 const readButton=(file,title)=>`<button type="button" class="text-button" data-read="${esc(file)}" data-title="${esc(title)}">Lire ${esc(title)}</button>`
 const proofLinks=ids=>ids.map(id=>readButton(proofs.find(p=>p.id===id).path,id)).join(' · ')
